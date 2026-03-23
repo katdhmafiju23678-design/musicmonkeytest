@@ -1,0 +1,1674 @@
+
+<!DOCTYPE html>
+<html dir="ltr">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Links Of CSS File -->
+        <link rel="stylesheet" href="assets/css/remixicon.css">
+        <link rel="stylesheet" href="assets/css/flaticon_musfix.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/scrollCue.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+
+        <!-- Favicon -->
+		<link rel="icon" type="image/png" href="assets/images/favicon.ico">
+
+        <!-- Title -->
+        <title>playmusicmonkey &#8211; music the soul of life</title>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+        <!-- Font Family -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+	<style>
+		.logo-loader img{
+		width:120px;
+		animation: logoAnimation 2s infinite ease-in-out;
+		}
+
+		@keyframes logoAnimation{
+
+		0%{
+		transform: scale(1) rotate(0deg);
+		opacity:0.7;
+		}
+
+		50%{
+		transform: scale(1.1) rotate(10deg);
+		opacity:1;
+		}
+
+		100%{
+		transform: scale(1) rotate(0deg);
+		opacity:0.7;
+		}
+
+		}
+		</style> 
+	</head>
+    <body>
+
+       
+        <!-- Preloader -->
+        <div
+            id="preloader"
+            class="fixed top-0 left-0 right-0 bottom-0 z-[999] bg-black light:bg-white flex items-center justify-center"
+        >
+           <div class="logo-loader">
+        <img src="assets/images/logo.png" alt="logo">
+    </div>
+        </div>
+        <!-- End Preloader -->
+        
+        <!-- Navbar -->
+        <div
+            class="py-[15px] md:py-[25px] lg:py-[5px] xl:py-[30px] fixed top-0 left-0 right-0 z-[4] transition-all duration-300 ease-in-out"
+            id="navbar"
+        >
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="relative flex items-center flex-wrap lg:flex-nowrap justify-between lg:justify-start">
+                    <a href="index.html" class="flex-none inline-block">
+                        <img src="assets/images/logo.png" alt="logo">
+                    </a>
+                    <div class="flex-none lg:hidden">
+                        <button
+                            type="button"
+                            id="navbarBurgerToggle"
+                            class="navbar-burger-toggle inline-block leading-none"
+                        >
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                        </button>
+                    </div>
+                    <div class="hidden lg:flex items-center grow basis-full basis-auto gap-[25px] xl:gap-[35px]">
+                        <ul class="navbar-nav flex items-center flex-row gap-[25px] xl:gap-[35px] ltr:ml-auto rtl:mr-auto">
+                            <li class="nav-item relative">
+                                <a href="index.html" class="nav-link  active relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                    Home
+                                </a>
+                                
+                            </li>
+							  <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    About Us
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="about.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           About Us & Team
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="ourmission.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Our Mission
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="vision.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           Vision
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                           
+									<li class="nav-item relative ">
+                                        <a href="artists.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Artists
+                                        </a>
+                                    </li>
+									<li class="nav-item relative">
+                                        <a href="events.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Events
+                                        </a>
+                                    </li>
+                            <li class="nav-item relative">
+                                <a href="talent-form.php" class="nav-link relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                   Talent Form
+                                </a>
+                            </li>
+							  <li class="nav-item relative">
+                                <a href="contact.php" class="nav-link relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                    Contact Us
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-[20px] xl:gap-[25px]">
+                            <div class="flex items-center gap-[8px] xl:gap-[10px] text-lg leading-none">
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-youtube-line"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-facebook-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-tiktok-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-spotify-line"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-instagram-line"></i>
+                                </a>
+                            </div>
+                            <button
+                                type="button"
+                                id="navbarBurgerToggle"
+                                class="navbar-burger-toggle flex items-center justify-center rounded-full text-lg w-[50px] h-[50px] text-white border border-primary transition-all duration-300 ease-in-out hover:bg-primary"
+                            >
+                                <i class="ri-menu-3-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Navbar -->
+        
+        <!-- Sidebar Modal -->
+        <div class="sidebar-modal">
+            <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10">
+                <button
+                    type="button"
+                    class="inline-block w-[40px] h-[40px] flex items-center justify-center rounded-full border border-white/15 light:border-black/15 text-md leading-none text-white light:text-black transition-all duration-300 ease-in-out hover:text-white hover:bg-primary hover:border-primary"
+                >
+                    <i class="flaticon-close"></i>
+                </button>
+            </div>
+            <div class="overflow-y-scroll h-screen scrollbar" data-lenis-prevent>
+                <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10 lg:hidden">
+                    <ul class="sidebar-navbar-nav">
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link active block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Home
+                            </a>
+                            
+                        </li>
+						 <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    About Us
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="about.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           About Us & Team
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="ourmission.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Our Mission
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="vision.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           Vision
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                                <li class="nav-item mb-[20px] last:mb-0">
+                                    <a href="artists.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Artists
+                                    </a>
+                                </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                                    <a href="events.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Events
+                                    </a>
+                                </li>
+								<li class="nav-item mb-[20px] last:mb-0">
+                            <a href="talent-form.php" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                              Talent Form
+                            </a>
+                        </li>
+                       <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="contact.php" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-[20px] md:p-[30px] lg:p-[40px]">
+                    <p>
+                        Musfix is a modern music band dedicated to creating powerful, emotion-driven sound. We blend passion, creativity, and performance to deliver unforgettable musical experiences.
+                    </p>
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px] lg:mb-[20px]">
+                        Get In Touch
+                    </h3>
+                    <ul>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Email Us
+                                </span>
+                                <a href="mailto:Musicmonkeydigital@gmail.com" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    <span class="__cf_email__" data-cfemail="7e1c1111151710193e130b0d181706501d1113">Musicmonkeydigital@gmail.com</span>
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Call Us
+                                </span>
+                                <a href="tel:+919867256229" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    +91 98672 56229(WhatsApp Only)
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Visit Us
+                                </span>
+                                <a href="#" target="_blank" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                   Office No.702, Gazdar Enclave,Opp. Yashraj Studios,Veera Desai Rd,Andheri (W), Mumbai ,Maharashtra, 400102.
+                                </a>
+                            </div>
+                        </li>
+                       
+                    </ul>
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px]">
+                        Follow Us
+                    </h3>
+                    <ul class="flex items-center flex-wrap gap-[20px] text-lg">
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-youtube-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-tiktok-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-spotify-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-soundcloud-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-vimeo-fill"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="backdrop"></div>
+        <!-- End Sidebar Modal -->
+        
+        <!-- Banner -->
+        <div
+            class="pt-[120px] md:pt-[170px] lg:pt-[200px] xl:pt-[260px] 2xl:pt-[270px] bg-cover bg-center bg-no-repeat jarallax"
+            style="background-image: url(assets/images/banners/Remo-Pic-banner.jpg);"
+            data-jarallax='{"speed": 0.3}'
+        >
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-[25px]">
+                    <div class="lg:col-span-2 lg:max-w-[650px] xl:max-w-[770px]">
+                        <span class="inline-block text-sm border border-primary bg-white/10 rounded-[50px] py-[5px] px-[10px] text-white mb-[15px]">
+                            Electrifying Rock & Soul Experience
+                        </span>
+                        <h1 class="mb-0 !text-white text-4xl md:text-6xl lg:text-7xl xl:text-8xl text_animation">
+                            MUSIC MONKEY<br>The Soul Of Life<br><br>
+                        </h1>
+                    </div>
+                    <div class="lg:col-span-1 xl:max-w-[465px] ltr:lg:ml-auto rtl:lg:mr-auto">
+                        <!--<p class="md:text-base lg:text-lg text-white">
+                            Musfix brings you closer to your favorite artists with exclusive content, behind-the-scenes access, and a community of passionate music lovers.
+                        </p>
+                        <a href="artists.html" class="primary-btn mt-[10px] md:mt-[15px]">
+                            Explore Artists
+                        </a>-->
+                    </div>
+                </div>
+                <div class="text-center leading-none overflow-hidden mt-[40px] xl:mt-[50px">
+                    <h1
+                        class="text-3xl sm:text-5xl md:text-[180px] lg:text-[250px] xl:text-[180px] 2xl:text-[200px] leading-none uppercase text-transparent bg-cover bg-center bg-no-repeat bg-clip-text [-webkit-background-clip:text] [-webkit-text-fill-color:transparent] relative top-[11px] sm:top-[20px] md:top-[27px] lg:top-[39px] xl:top-[47px] 2xl:top-[54px]"
+                        style="background-image: url(assets/images/banners/banner.gif);"
+                    >
+                        Music Monkey
+                    </h1>
+                </div>
+            </div>
+        </div>
+        <!-- End Banner -->
+        
+       <div class="bg-black text-white py-[60px] md:py-0">
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="md:flex items-center gap-[25px] xl:gap-[50px] 2xl:gap-[100px] relative z-[1] ltr:lg:pl-[20px] rtl:lg:pr-[20px]">
+                    <div class="flex items-center gap-[25px] md:gap-[30px] lg:gap-[35px]">
+                        <img src="assets/images/banners/drums-sticks.jpg" class="w-[100px] md:w-[120px] lg:w-[150px]" alt="drums-sticks">
+                        <div class="w-[205px]">
+                            <h3 class="track-title text-lg md:text-xl !font-semibold !text-white mb-[8px]">
+                                Echoes of Tomorrow
+                            </h3>
+                            <span class="block">
+                                The Sound Waves
+                            </span>
+                        </div>
+                    </div>
+                    <div class="player md:w-[315px] lg:w-[450px] xl:w-[380px] 2xl:w-[450px] mt-[25px] md:mt-0" data-tracks="assets/images/audios/audio1.mp3,assets/images/audios/audio2.mp3,assets/images/audios/audio3.mp3" data-titles="Echoes of Tomorrow,Midnight Drive,Neon Skyline">
+                        <audio src="assets/images/audios/audio1.mp3"></audio>
+                        <div class="flex items-center justify-between mx-auto max-w-[170px]">
+                            <button class="restartBtn transition-all duration-300 ease-in-out hover:text-primary" type="button">
+                                <i class="ri-reset-left-line"></i>
+                            </button>
+                            <button class="rewindBtn transition-all duration-300 ease-in-out hover:text-primary" type="button">
+                                <i class="ri-skip-back-line"></i>
+                            </button>
+                            <button class="playPauseBtn h-[25px] w-[25px] flex items-center justify-center rounded-full bg-primary text-black text-sm">
+                                <span class="playPauseIcon ri-play-fill"></span>
+                            </button>
+                            <button class="fastForwardBtn transition-all duration-300 ease-in-out hover:text-primary" type="button">
+                                <i class="ri-skip-forward-line"></i>
+                            </button>
+                            <button class="loopBtn transition-all duration-300 ease-in-out hover:text-primary" type="button">
+                                <i class="ri-shuffle-line"></i>
+                            </button>
+                        </div>
+                        <div class="flex items-center justify-between mb-[7px]">
+                            <span class="current-time text-xs flex-none">
+                                0:00
+                            </span>
+                            <span class="duration text-xs ltr:text-right rtl:text-left flex-none">0:20</span>
+                        </div>
+                        <div class="progress relative h-[6px] rounded-full bg-white/20 cursor-pointer overflow-hidden">
+                            <div class="progress-bar absolute inset-y-0 left-0 w-0 rounded-full bg-primary"></div>
+                        </div>
+                    </div>
+                    <img src="assets/images/banners/cd.png" class="absolute ltr:left-0 rtl:right-0 ltr:2xl:-left-[35px] rtl:2xl:-right-[35px] top-1/2 -translate-y-1/2 -z-[1] !hidden lg:!inline" alt="cd">
+                </div>
+            </div>
+        </div>
+        <!-- About -->
+       <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] bg-navy-black light:bg-white relative z-[1]">
+            <div class="container">
+                <div class="mb-[25px] xl:mb-[55px] grid grid-cols-1 xl:grid-cols-3 gap-[25px]">
+                    <div class="xl:col-span-1 xl:order-2">
+                        <div class="bg-primary text-white px-[20px] md:px-[30px] py-[30px] md:py-[40px] relative xl:-top-[295px] xl:-mb-[295px] ltr:xl:ml-[25px] rtl:xl:mr-[25px]" data-cue="slideInUp" data-show="true" style="animation-name: slideInUp; animation-duration: 600ms; animation-timing-function: ease; animation-delay: 0ms; animation-direction: normal; animation-fill-mode: both;">
+                            <div class="flex items-center gap-[15px] md:gap-[20px] border-b border-dashed border-white/35 last:border-b-0 py-[20px] md:py-[25px] first:pt-0 last:pb-0">
+                                <div class="flex items-center justify-center w-[75px] h-[75px] rounded-full bg-black flex-none text-4xl">
+                                    <i class="flaticon-music-album relative top-[3px]"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg md:text-xl !font-semibold !text-white mb-[8px]">
+                                        New album out now
+                                    </h3>
+                                    <p>
+                                        Stream our latest album on all platforms.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-[15px] md:gap-[20px] border-b border-dashed border-white/35 last:border-b-0 py-[20px] md:py-[25px] first:pt-0 last:pb-0">
+                                <div class="flex items-center justify-center w-[75px] h-[75px] rounded-full bg-black flex-none text-4xl">
+                                    <i class="flaticon-tickets relative top-[3px]"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg md:text-xl !font-semibold !text-white mb-[8px]">
+                                        World tour 2026
+                                    </h3>
+                                    <p>
+                                        Get tickets for our upcoming shows.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-[15px] md:gap-[20px] border-b border-dashed border-white/35 last:border-b-0 py-[20px] md:py-[25px] first:pt-0 last:pb-0">
+                                <div class="flex items-center justify-center w-[75px] h-[75px] rounded-full bg-black flex-none text-4xl">
+                                    <i class="flaticon-store relative top-[3px]"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg md:text-xl !font-semibold !text-white mb-[8px]">
+                                        Exclusive merch
+                                    </h3>
+                                    <p>
+                                        Limited edition items in our store.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-2 xl:order-1">
+                        <h2 class="mb-0 !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text_animation" style="perspective: 600px;"><div style="display: block; text-align: start; position: relative; translate: none; rotate: none; scale: none; transform-origin: 423.831px 35.2px; transform: translate(0px, 0px); opacity: 1;">
+						MUSIC MONKEY-</div><div style="display: block; text-align: start; position: relative; translate: none; rotate: none; scale: none; transform-origin: 423.831px 35.2px; transform: translate(0px, 0px); opacity: 1;">Play & Enjoy Music All Day </div>
+						</h2>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <div style="overflow: hidden; height: 537px !important; position: relative;"><img src="assets/images/about.jpg" class="ukiyo !object-contain" alt="about-image" style="display: block; overflow: hidden; backface-visibility: hidden; object-fit: cover; width: 524px; height: 805.5px !important; transform: translate3d(0px, -112.244px, 0px);"></div>
+                    </div>
+                    <div>
+                        <p class="text-base md:text-lg xl:text-xl font-semibold">
+                            Welcome to the plethora of musical extravaganza, your favourite YouTube Channel, and a Music Streaming platform MUSIC MONKEY, presenting a vast collection of Bollywood Music, Hindi Songs, Punjabi, and scintillating dance music for every mood and genre. Find the latest music solos and enthralling dance music videos.
+                        </p>
+                        <!--<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-[25px] my-[25px] md:my-[35px]">
+                            <div class="ltr:xl:mr-[35px] rtl:xl:ml-[35px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20">
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">15</span>
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Albums
+                                    </span>
+                                </div>
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">200</span>+
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Shows
+                                    </span>
+                                </div>
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">4</span>M+
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Streams
+                                    </span>
+                                </div>
+                            </div>
+                            <div>
+                                <p>
+                                    Through 15 studio albums and countless live performances across Europe and North America, we have built a dedicated following of music lovers who appreciate authentic storytelling through sound.
+                                </p>
+                            </div>
+                        </div>
+                        <p>
+                            Our latest album, "<span class="text-primary">Echoes of Tomorrow</span>", represents our most ambitious work to date, exploring themes of connection, technology and the human experience.
+                        </p>-->
+                        <a href="about.html" class="primary-btn hover:!bg-black mt-[10px] md:mt-[20px]">
+                            Know More About Music Monkey
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute top-0 left-0 right-0 -z-[1] text-center mx-auto light:opacity-10">
+                <img src="assets/images/shapes/shape1.png" class="w-full" alt="shape1">
+            </div>
+        </div><!-- End About -->
+        
+       
+        <!-- Events -->
+       <!-- <div class="pt-[60px] md:pt-[80px] lg:pt-[100px] xl:pt-[120px] relative z-[1]">
+            <div class="container">
+                <h2 class="mb-[25px] md:mb-[35px] lg:mb-[45px] xl:mb-[55px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text_animation">
+                    Join us for unforgettable musical experiences - from intimate shows to massive festivals
+                </h2>
+                <div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-[20px] lg:gap-[25px] border-b border-white/20 light:border-black/20 first:border-t py-[20px]">
+                        <div class="sm:flex items-center ltr:lg:-mr-[70px] rtl:lg:-ml-[70px] ltr:xl:-mr-[100px] rtl:xl:-ml-[100px]">
+                            <div class="lg:text-center flex-none md:text-base lg:text-lg ltr:sm:border-r rtl:sm:border-l border-white/20 light:border-black/20 sm:w-[50px] md:w-[95px] lg:w-[110px] xl:w-[155px] md:py-[15px] lg:py-[25px]">
+                                <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl text-primary">
+                                    30
+                                </span>
+                                Nov
+                            </div>
+                            <div class="ltr:sm:pl-[25px] rtl:sm:pr-[25px] ltr:md:pl-[50px] rtl:md:pr-[50px] ltr:lg:pl-[35px] rtl:lg:pr-[35px] ltr:xl:pl-[50px] rtl:xl:pr-[50px] mt-[15px] sm:mt-0">
+                                <h3 class="!font-semibold text-2xl md:text-4xl xl:text-5xl mb-[12px]">
+                                    <a href="event-details.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        Berlin music week
+                                    </a>
+                                </h3>
+                                <ul class="md:text-base lg:text-lg">
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Berlin, Germany
+                                    </li>
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Tempodrom & Various Venues
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="md:flex items-center lg:justify-between gap-[30px] ltr:lg:pl-[70px] rtl:lg:pr-[70px] ltr:xl:pl-[150px] rtl:xl:pr-[150px]">
+                            <ul class="mb-[20px] md:mb-0">
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-time-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    9:00 PM
+                                </li>
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-group-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    Festival
+                                </li>
+                            </ul>
+                            <div class="flex items-center gap-[20px] md:gap-[25px] xl:gap-[30px] flex-none">
+                                <span class="block font-semibold md:text-base lg:text-lg">
+                                    $75
+                                </span>
+                                <a href="tickets.html" class="primary-btn">
+                                    Get Tickets
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-[20px] lg:gap-[25px] border-b border-white/20 light:border-black/20 first:border-t py-[20px]">
+                        <div class="sm:flex items-center ltr:lg:-mr-[70px] rtl:lg:-ml-[70px] ltr:xl:-mr-[100px] rtl:xl:-ml-[100px]">
+                            <div class="lg:text-center flex-none md:text-base lg:text-lg ltr:sm:border-r rtl:sm:border-l border-white/20 light:border-black/20 sm:w-[50px] md:w-[95px] lg:w-[110px] xl:w-[155px] md:py-[15px] lg:py-[25px]">
+                                <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl text-primary">
+                                    10
+                                </span>
+                                Dec
+                            </div>
+                            <div class="ltr:sm:pl-[25px] rtl:sm:pr-[25px] ltr:md:pl-[50px] rtl:md:pr-[50px] ltr:lg:pl-[35px] rtl:lg:pr-[35px] ltr:xl:pl-[50px] rtl:xl:pr-[50px] mt-[15px] sm:mt-0">
+                                <h3 class="!font-semibold text-2xl md:text-4xl xl:text-5xl mb-[12px]">
+                                    <a href="event-details.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        VIP fan experience
+                                    </a>
+                                </h3>
+                                <ul class="md:text-base lg:text-lg">
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Paris, France
+                                    </li>
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Accor Arena - VIP Lounge
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="md:flex items-center lg:justify-between gap-[30px] ltr:lg:pl-[70px] rtl:lg:pr-[70px] ltr:xl:pl-[150px] rtl:xl:pr-[150px]">
+                            <ul class="mb-[20px] md:mb-0">
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-time-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    5:30 PM
+                                </li>
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-group-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    Limited to 50
+                                </li>
+                            </ul>
+                            <div class="flex items-center gap-[20px] md:gap-[25px] xl:gap-[30px] flex-none">
+                                <span class="block font-semibold md:text-base lg:text-lg">
+                                    $120
+                                </span>
+                                <a href="tickets.html" class="primary-btn">
+                                    Get Tickets
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-[20px] lg:gap-[25px] border-b border-white/20 light:border-black/20 first:border-t py-[20px]">
+                        <div class="sm:flex items-center ltr:lg:-mr-[70px] rtl:lg:-ml-[70px] ltr:xl:-mr-[100px] rtl:xl:-ml-[100px]">
+                            <div class="lg:text-center flex-none md:text-base lg:text-lg ltr:sm:border-r rtl:sm:border-l border-white/20 light:border-black/20 sm:w-[50px] md:w-[95px] lg:w-[110px] xl:w-[155px] md:py-[15px] lg:py-[25px]">
+                                <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl text-primary">
+                                    15
+                                </span>
+                                Dec
+                            </div>
+                            <div class="ltr:sm:pl-[25px] rtl:sm:pr-[25px] ltr:md:pl-[50px] rtl:md:pr-[50px] ltr:lg:pl-[35px] rtl:lg:pr-[35px] ltr:xl:pl-[50px] rtl:xl:pr-[50px] mt-[15px] sm:mt-0">
+                                <h3 class="!font-semibold text-2xl md:text-4xl xl:text-5xl mb-[12px]">
+                                    <a href="event-details.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        Music for hope
+                                    </a>
+                                </h3>
+                                <ul class="md:text-base lg:text-lg">
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Amsterdam, Netherlands
+                                    </li>
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Royal Concert Hall
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="md:flex items-center lg:justify-between gap-[30px] ltr:lg:pl-[70px] rtl:lg:pr-[70px] ltr:xl:pl-[150px] rtl:xl:pr-[150px]">
+                            <ul class="mb-[20px] md:mb-0">
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-time-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    7:30 PM
+                                </li>
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-group-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    All Ages
+                                </li>
+                            </ul>
+                            <div class="flex items-center gap-[20px] md:gap-[25px] xl:gap-[30px] flex-none">
+                                <span class="block font-semibold md:text-base lg:text-lg">
+                                    $100
+                                </span>
+                                <a href="tickets.html" class="primary-btn">
+                                    Get Tickets
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-[20px] lg:gap-[25px] border-b border-white/20 light:border-black/20 first:border-t py-[20px]">
+                        <div class="sm:flex items-center ltr:lg:-mr-[70px] rtl:lg:-ml-[70px] ltr:xl:-mr-[100px] rtl:xl:-ml-[100px]">
+                            <div class="lg:text-center flex-none md:text-base lg:text-lg ltr:sm:border-r rtl:sm:border-l border-white/20 light:border-black/20 sm:w-[50px] md:w-[95px] lg:w-[110px] xl:w-[155px] md:py-[15px] lg:py-[25px]">
+                                <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl text-primary">
+                                    20
+                                </span>
+                                Dec
+                            </div>
+                            <div class="ltr:sm:pl-[25px] rtl:sm:pr-[25px] ltr:md:pl-[50px] rtl:md:pr-[50px] ltr:lg:pl-[35px] rtl:lg:pr-[35px] ltr:xl:pl-[50px] rtl:xl:pr-[50px] mt-[15px] sm:mt-0">
+                                <h3 class="!font-semibold text-2xl md:text-4xl xl:text-5xl mb-[12px]">
+                                    <a href="event-details.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        Winter solstice show
+                                    </a>
+                                </h3>
+                                <ul class="md:text-base lg:text-lg">
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Reykjavik, Iceland
+                                    </li>
+                                    <li class="inline-block relative ltr:mr-[23px] rtl:ml-[23px] before:w-px before:h-[18px] before:bg-white/20 light:before:bg-black/20 before:absolute before:top-1/2 before:-translate-y-1/2 ltr:before:-right-[15px] rtl:before:-left-[15px] last:before:hidden ltr:last:mr-0 rtl:last:ml-0">
+                                        Harpa Concert Hall
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="md:flex items-center lg:justify-between gap-[30px] ltr:lg:pl-[70px] rtl:lg:pr-[70px] ltr:xl:pl-[150px] rtl:xl:pr-[150px]">
+                            <ul class="mb-[20px] md:mb-0">
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-time-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    8:30 PM
+                                </li>
+                                <li class="relative inline-block lg:block lg:mb-[15px] last:mb-0 ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] ltr:mr-[15px] rtl:ml-[15px] lg:!mx-0 ltr:last:mr-0 rtl:last:ml-0">
+                                    <i class="ri-group-line absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md md:-mt-px"></i>
+                                    All Ages
+                                </li>
+                            </ul>
+                            <div class="flex items-center gap-[20px] md:gap-[25px] xl:gap-[30px] flex-none">
+                                <span class="block font-semibold md:text-base lg:text-lg">
+                                    $50
+                                </span>
+                                <a href="tickets.html" class="primary-btn">
+                                    Get Tickets
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ltr:text-right rtl:text-left mt-[20px] md:mt-[25px]">
+                    <a href="events.html" class="inline-block font-medium transition-all duration-300 ease-in-out text-primary hover:underline">
+                        View All Events
+                    </a>
+                </div>
+            </div>
+            <div class="absolute top-0 left-0 right-0 -z-[1] text-center mx-auto light:opacity-8">
+                <img src="assets/images/shapes/shape2.png" class="w-full" alt="shape2">
+            </div>
+        </div>-->
+        <!-- End Events -->
+		
+		
+	   <!-- Text Slider -->
+        <div class="overflow-hidden font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl whitespace-nowrap border-b border-white/20 light:border-black/10 pb-[3px] sm:pb-[5px] md:pb-[8px] lg:pb-[10px] xl:pb-[12px]">
+            <div class="marquee py-[20px] md:py-[30px] lg:py-[40px]">
+                Explore our visual journey through photos, artwork, and behind-the-scenes moments
+            </div>
+        </div>
+        <!-- End Text Slider -->
+     
+		
+           <!-- Artists -->
+        <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] relative z-[1]">
+            <div class="container">
+                <h2 class="mb-[25px] md:mb-[45px] lg:mb-[75px] xl:mb-[90px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text_animation">
+                Artists
+				</h2>
+                <!--<div class="grid grid-cols-1 lg:grid-cols-3 gap-[25px] md:gap-[45px] lg:gap-[25px] items-center">
+                    <div class="lg:col-span-2">
+                        <div class="flex flex-wrap gap-[25px] md:gap-0">
+                            <div class="ltr:md:pr-[45px] rtl:md:pl-[45px] ltr:md:mr-[45px] rtl:md:ml-[45px] ltr:xl:pr-[60px] rtl:xl:pl-[60px] ltr:xl:mr-[60px] rtl:xl:ml-[60px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20 last:border-0 ltr:last:mr-0 rtl:last:ml-0 ltr:last:pr-0 rtl:last:pl-0">
+                                <h3 class="!text-primary !font-semibold text-2xl md:text-4xl xl:text-5xl mb-[5px]">
+                                    40+
+                                </h3>
+                                <span class="block font-medium text-base md:text-lg xl:text-xl">
+                                    Cities
+                                </span>
+                            </div>
+                            <div class="ltr:md:pr-[45px] rtl:md:pl-[45px] ltr:md:mr-[45px] rtl:md:ml-[45px] ltr:xl:pr-[60px] rtl:xl:pl-[60px] ltr:xl:mr-[60px] rtl:xl:ml-[60px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20 last:border-0 ltr:last:mr-0 rtl:last:ml-0 ltr:last:pr-0 rtl:last:pl-0">
+                                <h3 class="!text-primary !font-semibold text-2xl md:text-4xl xl:text-5xl mb-[5px]">
+                                    20+
+                                </h3>
+                                <span class="block font-medium text-base md:text-lg xl:text-xl">
+                                    Countries
+                                </span>
+                            </div>
+                            <div class="ltr:md:pr-[45px] rtl:md:pl-[45px] ltr:md:mr-[45px] rtl:md:ml-[45px] ltr:xl:pr-[60px] rtl:xl:pl-[60px] ltr:xl:mr-[60px] rtl:xl:ml-[60px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20 last:border-0 ltr:last:mr-0 rtl:last:ml-0 ltr:last:pr-0 rtl:last:pl-0">
+                                <h3 class="!text-primary !font-semibold text-2xl md:text-4xl xl:text-5xl mb-[5px]">
+                                    42
+                                </h3>
+                                <span class="block font-medium text-base md:text-lg xl:text-xl">
+                                    Shows
+                                </span>
+                            </div>
+                            <div class="ltr:md:pr-[45px] rtl:md:pl-[45px] ltr:md:mr-[45px] rtl:md:ml-[45px] ltr:xl:pr-[60px] rtl:xl:pl-[60px] ltr:xl:mr-[60px] rtl:xl:ml-[60px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20 last:border-0 ltr:last:mr-0 rtl:last:ml-0 ltr:last:pr-0 rtl:last:pl-0">
+                                <h3 class="!text-primary !font-semibold text-2xl md:text-4xl xl:text-5xl mb-[5px]">
+                                    6
+                                </h3>
+                                <span class="block font-medium text-base md:text-lg xl:text-xl">
+                                    Continents
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-1">
+                        <h2 class="mb-0 !font-semibold text-2xl md:text-4xl xl:text-5xl">
+                            World Tour 2026
+                        </h2>
+                    </div>
+                </div>-->
+                <div class="mt-[25px] md:mt-[35px] lg:mt-[75px] xl:mt-[100px]"></div>
+                <div class="swiper toursSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/amit-gupta.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Amit Gupta
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/ArmanAhmad.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Arman Ahmad
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/ayy-jay.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Ayy Jay
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/Bhoomi-Trivedi.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Bhoomi Trivedi
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/daddy-amancito.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Daddy Amancito
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/dilbagh-singh.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Dilbagh Singh
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/LOC-pic.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            LOC
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/piyush-ambhore.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Piyush Ambhore
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/prateek-gandhi.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Prateek Gandhi
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+						<div class="swiper-slide">
+                            <div class="group relative overflow-hidden">
+                                <img src="assets/images/artists/Shahid-Mallya.png" class="transition-all duration-300 ease-in-out group-hover:scale-110" alt="tour-image">
+                                <div
+                                    class="absolute top-0 left-0 right-0 bottom-0"
+                                    style="background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0.7) 83.46%);"
+                                ></div>
+                                <!--<div class="w-[70px] h-[80px] md:w-[80px] md:h-[95px] bg-primary absolute top-[20px] md:top-[30px] ltr:left-[20px] rtl:right-[20px] ltr:md:left-[30px] rtl:md:right-[30px] flex items-center justify-center text-center text-white">
+                                    <div class="md:text-base lg:text-lg">
+                                        <span class="block leading-none font-semibold text-2xl md:text-4xl xl:text-5xl">
+                                            30
+                                        </span>
+                                        Nov
+                                    </div>
+                                </div>-->
+                                <div class="absolute left-0 right-0 bottom-0 z-[1] p-[20px] md:p-[30px]">
+                                    <h3 class="!font-semibold !text-white text-base md:text-lg lg:text-xl mb-[10px] transition-all duration-300 ease-in-out group-hover:-translate-y-[65px] group-hover:md:-translate-y-[75px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Shahid Mallya
+                                        </a>
+                                    </h3>
+                                    
+                                    <div class="flex items-center gap-[15px] md:gap-[20px] absolute bottom-0 left-0 right-0 p-[20px] md:p-[30px] transition-all duration-300 ease-in-out opacity-0 invisible group-hover:opacity-100 group-hover:visible">
+                                        <a href="#" class="primary-btn">
+                                            Read More
+                                        </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+					
+					</div>
+                </div>
+            </div>
+            <div class="absolute -top-[100px] md:-top-[200px] lg:-top-[300px] left-0 right-0 -z-[1] text-center mx-auto light:opacity-10">
+                <img src="assets/images/shapes/shape5.png" class="w-full" alt="shape5">
+            </div>
+        </div>
+        <!-- End Artists -->
+       
+   <!--channel-->
+       <div class="pb-[60px] pt-[60px] md:pb-[80px] lg:pb-[100px] xl:pb-[120px] bg-navy-black light:bg-[#f9f9f9] relative z-[1]">
+            <div class="container">
+                <h2 class="mb-[25px] md:mb-[35px] lg:mb-[45px] xl:mb-[55px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text-center text_animation" style="perspective: 600px;"><div style="display: block; text-align: center; position: relative; translate: none; rotate: none; scale: none; transform-origin: 642px 35.2px; transform: translate(0px, 0px); opacity: 1;"> Our channels </div></h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[25px]" data-cues="slideInUp" data-group="channelsContent" data-disabled="true">
+                    <div class="group text-center" data-cue="slideInUp" data-group="channelsContent" data-show="true" style="animation-name: slideInUp; animation-duration: 600ms; animation-timing-function: ease; animation-delay: 0ms; animation-direction: normal; animation-fill-mode: both;">
+                        <div class="flex items-center justify-center bg-black light:bg-white border border-white/20 light:border-black/10 w-[150px] md:w-[200px] h-[150px] md:h-[200px] rounded-full mx-auto mb-[20px] md:mb-[25px] relative">
+                            <div>
+                                <i class="ri-youtube-fill text-4xl md:text-5xl leading-none text-primary"></i>
+                                <span class="block mt-[10px] md:mt-[15px] mx-auto max-w-[100px]">
+                                    5.2M subscribers
+                                </span>
+                            </div>
+                            <a href="#" target="_blank" class="absolute top-0 left-0 right-0 bottom-0 block rounded-full z-[1]"></a>
+                        </div>
+                        <h3 class="!font-semibold text-lg md:text-xl mb-0">
+                            <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary" target="_blank">
+                                YouTube
+                            </a>
+                        </h3>
+                    </div>
+                    <div class="group text-center lg:mt-[50px]" data-cue="slideInUp" data-group="channelsContent" data-show="true" style="animation-name: slideInUp; animation-duration: 600ms; animation-timing-function: ease; animation-delay: 180ms; animation-direction: normal; animation-fill-mode: both;">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-0">
+                            <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary" target="_blank">
+                                Vimeo
+                            </a>
+                        </h3>
+                        <div class="flex items-center justify-center bg-black light:bg-white border border-white/20 light:border-black/10 w-[150px] md:w-[200px] h-[150px] md:h-[200px] rounded-full mx-auto mt-[20px] md:mt-[25px] relative">
+                            <div>
+                                <i class="ri-vimeo-fill text-4xl md:text-5xl leading-none text-primary"></i>
+                                <span class="block mt-[10px] md:mt-[15px] mx-auto max-w-[100px]">
+                                    320K Followers
+                                </span>
+                            </div>
+                            <a href="#" target="_blank" class="absolute top-0 left-0 right-0 bottom-0 block rounded-full z-[1]"></a>
+                        </div>
+                    </div>
+                    <div class="group text-center lg:mt-[50px]" data-cue="slideInUp" data-group="channelsContent" data-show="true" style="animation-name: slideInUp; animation-duration: 600ms; animation-timing-function: ease; animation-delay: 360ms; animation-direction: normal; animation-fill-mode: both;">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-0">
+                            <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary" target="_blank">
+                                TikTok
+                            </a>
+                        </h3>
+                        <div class="flex items-center justify-center bg-black light:bg-white border border-white/20 light:border-black/10 w-[150px] md:w-[200px] h-[150px] md:h-[200px] rounded-full mx-auto mt-[20px] md:mt-[25px] relative">
+                            <div>
+                                <i class="ri-tiktok-fill text-4xl md:text-5xl leading-none text-primary"></i>
+                                <span class="block mt-[10px] md:mt-[15px] mx-auto max-w-[100px]">
+                                    1.1M Followers
+                                </span>
+                            </div>
+                            <a href="#" target="_blank" class="absolute top-0 left-0 right-0 bottom-0 block rounded-full z-[1]"></a>
+                        </div>
+                    </div>
+                    <div class="group text-center" data-cue="slideInUp" data-group="channelsContent" data-show="true" style="animation-name: slideInUp; animation-duration: 600ms; animation-timing-function: ease; animation-delay: 540ms; animation-direction: normal; animation-fill-mode: both;">
+                        <div class="flex items-center justify-center bg-black light:bg-white border border-white/20 light:border-black/10 w-[150px] md:w-[200px] h-[150px] md:h-[200px] rounded-full mx-auto mb-[20px] md:mb-[25px] relative">
+                            <div>
+                                <i class="ri-instagram-fill text-4xl md:text-5xl leading-none text-primary"></i>
+                                <span class="block mt-[10px] md:mt-[15px] mx-auto max-w-[100px]">
+                                    2.3M Followers
+                                </span>
+                            </div>
+                            <a href="#" target="_blank" class="absolute top-0 left-0 right-0 bottom-0 block rounded-full z-[1]"></a>
+                        </div>
+                        <h3 class="!font-semibold text-lg md:text-xl mb-0">
+                            <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary" target="_blank">
+                                Instagram
+                            </a>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 -z-[1] text-center mx-auto light:opacity-5">
+                <img src="assets/images/shapes/shape4.png" class="w-full" alt="shape4">
+            </div>
+        </div>
+        <!--end channel-->
+		
+		
+        <!-- Videos -->
+       <!-- <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] bg-navy-black light:bg-[#f9f9f9]">
+            <div class="container">
+                <h2 class="mb-[25px] md:mb-[35px] lg:mb-[45px] xl:mb-[55px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text_animation">
+                    Watch our latest music videos, live performances, behind-the-scenes content, and more
+                </h2>
+                <div class="swiper videosSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="relative group bg-navy-black light:bg-[#f9f9f9]">
+                                <div class="image text-center relative">
+                                    <img src="assets/images/videos/video1.jpg" alt="video-image">
+                                    <div
+                                        class="absolute top-0 left-0 right-0 bottom-0"
+                                        style="background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, #000000 100%);"
+                                    ></div>
+                                </div>
+                                <a href="#" class="w-[83px] h-[83px] rounded-full bg-white text-black text-3xl hidden lg:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 z-[1] transition-all duration-300 ease-in-out hover:bg-primary hover:text-white group-hover:opacity-0 group-hover:invisible pt-[5px] -mt-[40px]" target="_blank">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </a>
+                                <div class="flex items-center justify-center absolute top-[10px] md:top-[30px] lg:top-1/2 lg:-translate-y-1/2 ltr:left-[15px] rtl:right-[15px] ltr:md:left-[30px] rtl:md:right-[30px] lg:!left-1/2 lg:!right-auto lg:-translate-x-1/2 z-[1] lg:-mt-[40px] text-white gap-[5px] transition-all duration-300 ease-in-out lg:opacity-0 lg:invisible group-hover:opacity-100 group-hover:visible">
+                                    <span class="font-medium ltr:mr-[5px] rtl:ml-[5px]">
+                                        Play On:
+                                    </span>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#1DB954] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#1DB954]">
+                                        <i class="flaticon-spotify"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#FF0000] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#FF0000]">
+                                        <i class="flaticon-youtube"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#ff7700] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#ff7700]">
+                                        <i class="flaticon-soundcloud-logo"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#EE1D52] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#EE1D52]">
+                                        <i class="flaticon-tik-tok"></i>
+                                    </a>
+                                </div>
+                                <div class="md:absolute left-0 right-0 bottom-0 z-[1] mt-[15px] md:mt-0 md:p-[30px] lg:p-[40px] xl:p-[50px]">
+                                    <h3 class="md:!text-white !font-semibold text-lg md:text-xl mb-[2px] md:mb-[5px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Neon Lights - Official Music Video
+                                        </a>
+                                    </h3>
+                                    <ul class="md:text-[#a0a0a0]">
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-calendar-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            Released: October 13, 2024
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-eye-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            5.2M Views
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-thumb-up-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            245K Likes
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-time-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            4:32
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="relative group bg-navy-black light:bg-[#f9f9f9]">
+                                <div class="image text-center relative">
+                                    <img src="assets/images/videos/video2.jpg" alt="video-image">
+                                    <div
+                                        class="absolute top-0 left-0 right-0 bottom-0"
+                                        style="background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, #000000 100%);"
+                                    ></div>
+                                </div>
+                                <a href="#" class="w-[83px] h-[83px] rounded-full bg-white text-black text-3xl hidden lg:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 z-[1] transition-all duration-300 ease-in-out hover:bg-primary hover:text-white group-hover:opacity-0 group-hover:invisible pt-[5px] -mt-[40px]" target="_blank">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </a>
+                                <div class="flex items-center justify-center absolute top-[10px] md:top-[30px] lg:top-1/2 lg:-translate-y-1/2 ltr:left-[15px] rtl:right-[15px] ltr:md:left-[30px] rtl:md:right-[30px] lg:!left-1/2 lg:!right-auto lg:-translate-x-1/2 z-[1] lg:-mt-[40px] text-white gap-[5px] transition-all duration-300 ease-in-out lg:opacity-0 lg:invisible group-hover:opacity-100 group-hover:visible">
+                                    <span class="font-medium ltr:mr-[5px] rtl:ml-[5px]">
+                                        Play On:
+                                    </span>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#1DB954] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#1DB954]">
+                                        <i class="flaticon-spotify"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#FF0000] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#FF0000]">
+                                        <i class="flaticon-youtube"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#ff7700] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#ff7700]">
+                                        <i class="flaticon-soundcloud-logo"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#EE1D52] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#EE1D52]">
+                                        <i class="flaticon-tik-tok"></i>
+                                    </a>
+                                </div>
+                                <div class="md:absolute left-0 right-0 bottom-0 z-[1] mt-[15px] md:mt-0 md:p-[30px] lg:p-[40px] xl:p-[50px]">
+                                    <h3 class="md:!text-white !font-semibold text-lg md:text-xl mb-[2px] md:mb-[5px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Horizon Line - Official Music Video
+                                        </a>
+                                    </h3>
+                                    <ul class="md:text-[#a0a0a0]">
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-calendar-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            Released: September 13, 2023
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-eye-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            1.5M views
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-thumb-up-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            99K Likes
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-time-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            3:21
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="relative group bg-navy-black light:bg-[#f9f9f9]">
+                                <div class="image text-center relative">
+                                    <img src="assets/images/videos/video3.jpg" alt="video-image">
+                                    <div
+                                        class="absolute top-0 left-0 right-0 bottom-0"
+                                        style="background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, #000000 100%);"
+                                    ></div>
+                                </div>
+                                <a href="#" class="w-[83px] h-[83px] rounded-full bg-white text-black text-3xl hidden lg:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 z-[1] transition-all duration-300 ease-in-out hover:bg-primary hover:text-white group-hover:opacity-0 group-hover:invisible pt-[5px] -mt-[40px]" target="_blank">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </a>
+                                <div class="flex items-center justify-center absolute top-[10px] md:top-[30px] lg:top-1/2 lg:-translate-y-1/2 ltr:left-[15px] rtl:right-[15px] ltr:md:left-[30px] rtl:md:right-[30px] lg:!left-1/2 lg:!right-auto lg:-translate-x-1/2 z-[1] lg:-mt-[40px] text-white gap-[5px] transition-all duration-300 ease-in-out lg:opacity-0 lg:invisible group-hover:opacity-100 group-hover:visible">
+                                    <span class="font-medium ltr:mr-[5px] rtl:ml-[5px]">
+                                        Play On:
+                                    </span>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#1DB954] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#1DB954]">
+                                        <i class="flaticon-spotify"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#FF0000] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#FF0000]">
+                                        <i class="flaticon-youtube"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#ff7700] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#ff7700]">
+                                        <i class="flaticon-soundcloud-logo"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#EE1D52] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#EE1D52]">
+                                        <i class="flaticon-tik-tok"></i>
+                                    </a>
+                                </div>
+                                <div class="md:absolute left-0 right-0 bottom-0 z-[1] mt-[15px] md:mt-0 md:p-[30px] lg:p-[40px] xl:p-[50px]">
+                                    <h3 class="md:!text-white !font-semibold text-lg md:text-xl mb-[2px] md:mb-[5px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            Creative Process - Official Music Video
+                                        </a>
+                                    </h3>
+                                    <ul class="md:text-[#a0a0a0]">
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-calendar-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            Released: August 18, 2025
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-eye-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            3.4M views
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-thumb-up-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            131K Likes
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-time-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            4:10
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="relative group bg-navy-black light:bg-[#f9f9f9]">
+                                <div class="image text-center relative">
+                                    <img src="assets/images/videos/video4.jpg" alt="video-image">
+                                    <div
+                                        class="absolute top-0 left-0 right-0 bottom-0"
+                                        style="background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, #000000 100%);"
+                                    ></div>
+                                </div>
+                                <a href="#" class="w-[83px] h-[83px] rounded-full bg-white text-black text-3xl hidden lg:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 z-[1] transition-all duration-300 ease-in-out hover:bg-primary hover:text-white group-hover:opacity-0 group-hover:invisible pt-[5px] -mt-[40px]" target="_blank">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </a>
+                                <div class="flex items-center justify-center absolute top-[10px] md:top-[30px] lg:top-1/2 lg:-translate-y-1/2 ltr:left-[15px] rtl:right-[15px] ltr:md:left-[30px] rtl:md:right-[30px] lg:!left-1/2 lg:!right-auto lg:-translate-x-1/2 z-[1] lg:-mt-[40px] text-white gap-[5px] transition-all duration-300 ease-in-out lg:opacity-0 lg:invisible group-hover:opacity-100 group-hover:visible">
+                                    <span class="font-medium ltr:mr-[5px] rtl:ml-[5px]">
+                                        Play On:
+                                    </span>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#1DB954] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#1DB954]">
+                                        <i class="flaticon-spotify"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#FF0000] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#FF0000]">
+                                        <i class="flaticon-youtube"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#ff7700] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#ff7700]">
+                                        <i class="flaticon-soundcloud-logo"></i>
+                                    </a>
+                                    <a href="#" target="_blank" class="flex items-center justify-center bg-[#EE1D52] w-[30px] h-[30px] md:w-[35px] md:h-[35px] rounded-full pt-[4px] transition-all ease-in-out duration-300 hover:bg-white hover:text-[#EE1D52]">
+                                        <i class="flaticon-tik-tok"></i>
+                                    </a>
+                                </div>
+                                <div class="md:absolute left-0 right-0 bottom-0 z-[1] mt-[15px] md:mt-0 md:p-[30px] lg:p-[40px] xl:p-[50px]">
+                                    <h3 class="md:!text-white !font-semibold text-lg md:text-xl mb-[2px] md:mb-[5px]">
+                                        <a href="#" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                            02 Arena - Official Music Video
+                                        </a>
+                                    </h3>
+                                    <ul class="md:text-[#a0a0a0]">
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-calendar-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            Released: August 18, 2025
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-eye-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            1.1M views
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-thumb-up-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            17K Likes
+                                        </li>
+                                        <li class="inline-block relative ltr:pl-[22px] rtl:pr-[22px] ltr:md:pl-[25px] rtl:md:pr-[25px] mt-[8px] ltr:mr-[15px] rtl:ml-[15px] ltr:md:mr-[25px] rtl:md:ml-[25px] ltr:last:mr-0 rtl:last:ml-0">
+                                            <i class="ri-time-line md:text-white absolute ltr:left-0 rtl:right-0 top-1/2 -translate-y-1/2 text-md -mt-px"></i>
+                                            3:54
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div thumbsSlider class="swiper videosSwiperThumbs mt-[25px] md:mt-[30px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="video-item flex items-center gap-[15px] md:gap-[20px] cursor-pointer">
+                                <div class="active w-[80px] md:w-[88px] h-[80px] md:h-[88px] text-primary flex flex-none items-center justify-center border border-white/20 light:border-black/20  pt-[5px] text-3xl transition-all duration-300 ease-in-out">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </div>
+                                <div>
+                                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[10px]">
+                                        Neon Lights
+                                    </h3>
+                                    <ul class="flex items-center flex-wrap gap-[10px] text-[#a0a0a0] light:text-body">
+                                        <li class="last:hidden">
+                                            Music Video
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                        <li class="last:hidden">
+                                            2024
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="border-active h-[3px] bg-white/20 light:bg-black/20 mt-[20px] md:mt-[25px] lg:mt-[30px] transition-all duration-300 ease-in-out"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="video-item flex items-center gap-[15px] md:gap-[20px] cursor-pointer">
+                                <div class="active w-[80px] md:w-[88px] h-[80px] md:h-[88px] text-primary flex flex-none items-center justify-center border border-white/20 light:border-black/20  pt-[5px] text-3xl transition-all duration-300 ease-in-out">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </div>
+                                <div>
+                                    <h3 class="!font-semibold text-lg md:text-xl mb-[10px]">
+                                        Horizon Line
+                                    </h3>
+                                    <ul class="flex items-center flex-wrap gap-[10px] text-[#a0a0a0] light:text-body">
+                                        <li class="last:hidden">
+                                            Acoustic Session
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                        <li class="last:hidden">
+                                            2023
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="border-active h-[3px] bg-white/20 light:bg-black/20 mt-[20px] md:mt-[25px] lg:mt-[30px] transition-all duration-300 ease-in-out"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="video-item flex items-center gap-[15px] md:gap-[20px] cursor-pointer">
+                                <div class="active w-[80px] md:w-[88px] h-[80px] md:h-[88px] text-primary flex flex-none items-center justify-center border border-white/20 light:border-black/20  pt-[5px] text-3xl transition-all duration-300 ease-in-out">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </div>
+                                <div>
+                                    <h3 class="!font-semibold text-lg md:text-xl mb-[10px]">
+                                        Creative Process
+                                    </h3>
+                                    <ul class="flex items-center flex-wrap gap-[10px] text-[#a0a0a0] light:text-body">
+                                        <li class="last:hidden">
+                                            Behind The Scenes
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                        <li class="last:hidden">
+                                            2025
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="border-active h-[3px] bg-white/20 light:bg-black/20 mt-[20px] md:mt-[25px] lg:mt-[30px] transition-all duration-300 ease-in-out"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="video-item flex items-center gap-[15px] md:gap-[20px] cursor-pointer">
+                                <div class="active w-[80px] md:w-[88px] h-[80px] md:h-[88px] text-primary flex flex-none items-center justify-center border border-white/20 light:border-black/20  pt-[5px] text-3xl transition-all duration-300 ease-in-out">
+                                    <i class="flaticon-play-button-arrowhead"></i>
+                                </div>
+                                <div>
+                                    <h3 class="!font-semibold text-lg md:text-xl mb-[10px]">
+                                        O2 Arena
+                                    </h3>
+                                    <ul class="flex items-center flex-wrap gap-[10px] text-[#a0a0a0] light:text-body">
+                                        <li class="last:hidden">
+                                            Live Performance
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                        <li class="last:hidden">
+                                            2022
+                                        </li>
+                                        <li class="last:hidden">
+                                            <div class="w-[5px] h-[5px] rounded-full bg-[#a0a0a0]"></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="border-active h-[3px] bg-white/20 light:bg-black/20 mt-[20px] md:mt-[25px] lg:mt-[30px] transition-all duration-300 ease-in-out"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>-->
+        <!-- End Videos -->
+     
+      <!-- Footer -->
+        <footer class="bg-navy-black text-white py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] relative z-[1]">
+            <div class="container">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px]">
+                    <div>
+                        <h3 class="!text-white !font-semibold text-base md:text-lg lg:text-xl mb-[15px] md:mb-[20px]">
+                            Explore
+                        </h3>
+                        <ul class="flex items-center flex-wrap gap-x-[20px] gap-y-[12px] md:gap-x-[25px] xl:gap-[35px]">
+                            <li>
+                                <a href="index.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    Home
+                                </a>
+                            </li>
+                            <li>
+                                <a href="artists.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    Artists
+                                </a>
+                            </li>
+                            <li>
+                                <a href="events.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    Events
+                                </a>
+                            </li>
+                            <li>
+                                <a href="about.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    About Us
+                                </a>
+                            </li>
+                            
+                            <li>
+                                <a href="contact.php" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    Contact Us
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="!text-white !font-semibold text-base md:text-lg lg:text-xl mb-[15px] md:mb-[20px]">
+                            Follow Us
+                        </h3>
+                        <ul class="flex items-center flex-wrap gap-x-[20px] gap-y-[12px] md:gap-x-[25px] xl:gap-[35px]">
+                            <li>
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-facebook-fill text-white relative -top-px"></i>
+                                    Facebook
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-youtube-fill text-white relative -top-px"></i>
+                                    YouTube
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-tiktok-fill text-white relative -top-px"></i>
+                                    TikTok
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-instagram-line text-white relative -top-px"></i>
+                                    Instagram
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-spotify-line text-white relative -top-px"></i>
+                                    Spotify
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="py-[15px] md:py-[20px]"></div>
+                <a href="index.html" class="block text-center text_animation">
+                    <img src="assets/images/musfix.png" alt="musfix">
+                </a>
+                <div class="py-[15px] md:py-[20px]"></div>
+                <div class="text-center ltr:md:text-left rtl:md:text-right grid grid-cols-1 md:grid-cols-2 gap-[15px] md:gap-[25px] items-center">
+                    <p class="text-[#a0a0a0] !mb-0">
+                        © <span class="text-white">2023 – Music Monkey</span>. All Rights Reserved. 
+                    </p>
+                    <ul class="flex items-center justify-center md:justify-end flex-wrap gap-[10px] md:gap-[15px] lg:gap-[20px]">
+                        <li>
+                            <a href="privacy-policy.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <div class="w-px h-[14px] bg-[#a0a0a0] opacity-60"></div>
+                        </li>
+                        <li>
+                            <a href="terms-of-service.html" class="text-[#a0a0a0] transition-all duration-300 ease-in-out hover:text-primary">
+                                Terms of Service
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="absolute top-0 left-0 right-0 -z-[1] text-center mx-auto -scale-100 invert opacity-5">
+                <img src="assets/images/shapes/shape6.png" alt="shape6">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 -z-[1] text-center mx-auto invert opacity-5">
+                <img src="assets/images/shapes/shape6.png" alt="shape6">
+            </div>
+        </footer>
+        <!-- End Footer -->
+        
+        <!-- Back To Top -->
+        <button
+            type="button"
+            id="backToTopBtn"
+        >
+            <i class="flaticon-up-arrow"></i>
+        </button>
+        <!-- End Back To Top -->
+
+        <!-- Light/Dark Mode -->
+        <button type="button" id="lightDarkToggle">
+            <i class="ri-moon-fill"></i>
+        </button>
+        <!-- End Light/Dark Mode -->
+
+
+        <!-- Links Of JS File -->
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/parallax.min.js"></script>
+        <script src="assets/js/gsap.min.js"></script>
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+        <script src="assets/js/SplitText.min.js"></script>
+        <script src="assets/js/scrollCue.min.js"></script>
+        <script src="assets/js/ukiyo.min.js"></script>
+        <script src="assets/js/lenis.js"></script>
+        <script src="assets/js/fslightbox.js"></script>
+        <script src="assets/js/gsap-custom.js"></script>
+        <script src="assets/js/custom.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9d78f9569f1fa6cb',t:'MTc3MjcxMjE3MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

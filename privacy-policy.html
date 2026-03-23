@@ -1,0 +1,1111 @@
+
+<!DOCTYPE html>
+<html dir="ltr">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Links Of CSS File -->
+        <link rel="stylesheet" href="assets/css/remixicon.css">
+        <link rel="stylesheet" href="assets/css/flaticon_musfix.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/scrollCue.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+
+        <!-- Favicon -->
+		<link rel="icon" type="image/png" href="assets/images/favicon.ico">
+
+        <!-- Title -->
+        <title>Musfix - Tailwind Music Band & Musician HTML Template</title>
+
+        <!-- Font Family -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+        <!-- Preloader -->
+        <div
+            id="preloader"
+            class="fixed top-0 left-0 right-0 bottom-0 z-[999] bg-black light:bg-white flex items-center justify-center"
+        >
+            <div class="loader"></div>
+        </div>
+        <!-- End Preloader -->
+        
+        <!-- Navbar -->
+        <div
+            class="py-[15px] md:py-[25px] lg:py-[5px] xl:py-[30px] fixed top-0 left-0 right-0 z-[4] transition-all duration-300 ease-in-out"
+            id="navbar"
+        >
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="relative flex items-center flex-wrap lg:flex-nowrap justify-between lg:justify-start">
+                    <a href="index.html" class="flex-none inline-block">
+                        <img src="assets/images/logo2.svg" alt="logo">
+                    </a>
+                    <div class="flex-none lg:hidden">
+                        <button
+                            type="button"
+                            id="navbarBurgerToggle"
+                            class="navbar-burger-toggle inline-block leading-none"
+                        >
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                        </button>
+                    </div>
+                    <div class="hidden lg:flex items-center grow basis-full basis-auto">
+                        <ul class="navbar-nav flex items-center flex-row gap-[25px] xl:gap-[35px] ltr:ml-[30px] rtl:mr-[30px] ltr:xl:ml-[100px] rtl:xl:mr-[100px] ltr:2xl:ml-[150px] rtl:2xl:mr-[150px]">
+                            <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Home
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="index.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Main Home
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="index-2.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Musician Home
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="index-3.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Music Band Home
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="index-4.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Video Home
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Discography
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="live-show.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Live Show
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="discography.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Discography
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="discography-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Discography Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Events
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="events.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Events
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="event-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Event Details
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="tours.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Tours
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="tickets.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Tickets
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle active relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Pages
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="about.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            About Us
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="artists.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Artists
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Videos
+                                        </a>
+                                        <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="videos.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Videos
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="video-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Video Details
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="gallery.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Gallery
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="testimonials.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Testimonials
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Shop
+                                        </a>
+                                        <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="shop.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Shop
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="cart.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Cart
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="checkout.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Checkout
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="product-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Product Details
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="faq.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            FAQ
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            My Account
+                                        </a>
+                                        <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="login.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Login
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="register.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Register
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="forgot-password.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Forgot Password
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            News
+                                        </a>
+                                        <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="news.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    News
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="news-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    News Details
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="privacy-policy.html" class="nav-link active relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Privacy Policy
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="terms-of-service.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Terms Of Service
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="error.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            404 Error Page
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Example Dropdown
+                                        </a>
+                                        <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="javascript:void(0);" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Dropdown Item 1
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="javascript:void(0);" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Dropdown Item 2
+                                                </a>
+                                            </li>
+                                            <li class="nav-item relative mb-[17px] last:mb-0">
+                                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                    Dropdown Item 3
+                                                </a>
+                                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                                        <a href="javascript:void(0);" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                            Item 1
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                                        <a href="javascript:void(0);" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                            Item 2
+                                                        </a>
+                                                    </li>
+                                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                                        <a href="javascript:void(0);" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                                            Item 3
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Music
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="music.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Music
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="music-details.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Music Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item relative">
+                                <a href="contact.html" class="nav-link relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    Contact Us
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-[20px] xl:gap-[25px] ltr:ml-auto rtl:mr-auto">
+                            <div class="flex items-center gap-[8px] xl:gap-[10px] text-lg leading-none">
+                                <a href="#" class="block text-white hover:underline transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-youtube-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:underline transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-facebook-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:underline transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-tiktok-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:underline transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-spotify-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:underline transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-instagram-fill"></i>
+                                </a>
+                            </div>
+                            <button
+                                type="button"
+                                id="navbarBurgerToggle"
+                                class="navbar-burger-toggle flex items-center justify-center rounded-full text-lg w-[50px] h-[50px] text-white border border-white transition-all duration-300 ease-in-out hover:bg-primary hover:border-primary"
+                            >
+                                <i class="ri-menu-3-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Navbar -->
+        
+        <!-- Sidebar Modal -->
+        <div class="sidebar-modal">
+            <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10">
+                <button
+                    type="button"
+                    class="inline-block w-[40px] h-[40px] flex items-center justify-center rounded-full border border-white/15 light:border-black/15 text-md leading-none text-white light:text-black transition-all duration-300 ease-in-out hover:text-white hover:bg-primary hover:border-primary"
+                >
+                    <i class="flaticon-close"></i>
+                </button>
+            </div>
+            <div class="overflow-y-scroll h-screen scrollbar" data-lenis-prevent>
+                <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10 lg:hidden">
+                    <ul class="sidebar-navbar-nav">
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Home
+                            </a>
+                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="index.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Main Home
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="index-2.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Musician Home
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="index-3.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Music Band Home
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="index-4.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Video Home
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Discography
+                            </a>
+                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="live-show.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Live Show
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="discography.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Discography
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="discography-details.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Discography Details
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Events
+                            </a>
+                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="events.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Events
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="event-details.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Event Details
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="tours.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Tours
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="tickets.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Tickets
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle active block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="about.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="artists.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Artists
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Videos
+                                    </a>
+                                    <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="videos.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Videos
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="video-details.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Video Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="gallery.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Gallery
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="testimonials.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Testimonials
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Shop
+                                    </a>
+                                    <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="shop.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Shop
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="cart.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Cart
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="checkout.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Checkout
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="product-details.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Product Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="faq.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        FAQ
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        My Account
+                                    </a>
+                                    <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="login.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Login
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="register.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Register
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="forgot-password.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Forgot Password
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        News
+                                    </a>
+                                    <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="news.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                News
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="news-details.html" class="nav-link active block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                News Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="privacy-policy.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Privacy Policy
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="terms-of-service.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Terms Of Service
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="error.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        404 Error Page
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Example Dropdown
+                                    </a>
+                                    <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="javascript:void(0);" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Dropdown Item 1
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="javascript:void(0);" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Dropdown Item 2
+                                            </a>
+                                        </li>
+                                        <li class="nav-item mb-[15px] last:mb-0">
+                                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                Dropdown Item 3
+                                            </a>
+                                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                                <li class="nav-item mb-[15px] last:mb-0">
+                                                    <a href="javascript:void(0);" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                        Item 1
+                                                    </a>
+                                                </li>
+                                                <li class="nav-item mb-[15px] last:mb-0">
+                                                    <a href="javascript:void(0);" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                                        Item 2
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Music
+                            </a>
+                            <ul class="dropdown-menu hidden transition-all duration-300 ease-in-out mt-[15px] py-[10px] ltr:border-l rtl:border-r border-white/15 light:border-black/10">
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="music.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Music
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-[15px] last:mb-0">
+                                    <a href="music-details.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Music Details
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="contact.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-[20px] md:p-[30px] lg:p-[40px]">
+                    <p>
+                        Musfix is a modern music band dedicated to creating powerful, emotion-driven sound. We blend passion, creativity, and performance to deliver unforgettable musical experiences.
+                    </p>
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px] lg:mb-[20px]">
+                        Get In Touch
+                    </h3>
+                    <ul>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Email Us
+                                </span>
+                                <a href="/cdn-cgi/l/email-protection#9efcf1f1f5f7f0f9def3ebedf8f7e6b0fdf1f3" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    <span class="__cf_email__" data-cfemail="d6b4b9b9bdbfb8b196bba3a5b0bfaef8b5b9bb">[email&#160;protected]</span>
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Call Us
+                                </span>
+                                <a href="tel:+1(525)4849484" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    +1 (525) 484 9484
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Visit Us
+                                </span>
+                                <a href="#" target="_blank" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    Seattle, WA 98101, United States
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-time-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Response Time
+                                </span>
+                                <span class="block light:text-black">
+                                    Within 24-48 hours
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px]">
+                        Follow Us
+                    </h3>
+                    <ul class="flex items-center flex-wrap gap-[20px] text-lg">
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-youtube-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-tiktok-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-spotify-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-soundcloud-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-vimeo-fill"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="backdrop"></div>
+        <!-- End Sidebar Modal -->
+        
+        <!-- Page Banner -->
+        <div class="bg-black text-white relative z-[1] pt-[110px] md:pt-[150px] lg:pt-[130px] xl:pt-[170px] light:overflow-hidden">
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center">
+                    <div>
+                        <div class="ltr:lg:ml-auto rtl:lg:mr-auto lg:max-w-[455px] xl:max-w-[630px]">
+                            <h1 class="mb-[10px] md:mb-[15px] lg:mb-[20px] !text-white text-3xl md:text-5xl lg:text-6xl xl:text-[64px] text_animation">
+                                Privacy Policy
+                            </h1>
+                            <ul class="md:text-base lg:text-lg flex items-center flex-wrap gap-[15px]">
+                                <li>
+                                    <a href="index.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        Home
+                                    </a>
+                                </li>
+                                <li>
+                                    <div class="w-[2px] h-[15px] md:h-[20px] bg-white rotate-[15deg]"></div>
+                                </li>
+                                <li>
+                                    Privacy Policy
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative ltr:xl:ml-auto rtl:xl:mr-auto xl:max-w-[575px]">
+                        <img src="assets/images/page-banner/page-banner5.jpg" alt="page-banner-image">
+                        <ul class="flex flex-wrap gap-[15px] sm:gap-[20px] md:gap-[30px] xl:gap-[50px] absolute bottom-0 left-0 right-0 p-[15px] sm:p-[20px] md:p-[30px]">
+                            <li>
+                                <span class="block mb-[3px]">
+                                    Call Us
+                                </span>
+                                <a href="tel:+1(525)4849484" class="font-bold text-md md:text-lg lg:text-xl transition-all duration-300 ease-in-out hover:text-primary">
+                                    +1 (525) 484 9484
+                                </a>
+                            </li>
+                            <li>
+                                <span class="block mb-[3px]">
+                                    Email Us
+                                </span>
+                                <a href="/cdn-cgi/l/email-protection#98faf7f7f3f1f6ffd8f5edebfef1e0b6fbf7f5" class="font-bold text-md md:text-lg lg:text-xl transition-all duration-300 ease-in-out hover:text-primary">
+                                    <span class="__cf_email__" data-cfemail="d6b4b9b9bdbfb8b196bba3a5b0bfaef8b5b9bb">[email&#160;protected]</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute top-0 left-0 right-0 -z-[2] text-center mx-auto">
+                <img src="assets/images/shapes/shape13.png" class="w-full" alt="shape13">
+            </div>
+        </div>
+        <!-- End Page Banner -->
+
+        <!-- Privacy Policy -->
+        <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] relative z-[1]">
+            <div class="container">
+                <div class="mx-auto xl:max-w-[960px] text-[#a0a0a0] light:text-body">
+                    <span class="block font-medium text-white light:text-black mb-[15px]">
+                        Last updated: [December 15, 2025]
+                    </span>
+                    <p>
+                        Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information.
+                    </p>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Information We Collect
+                    </h3>
+                    <p>
+                        We may collect:
+                    </p>
+                    <ul class="list-disc list-inside my-[15px] last:mb-0">
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Personal information (name, email, phone, etc.)
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Usage data (pages visited, browser type, device information)
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Cookies and tracking data
+                        </li>
+                    </ul>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        How We Use Your Information
+                    </h3>
+                    <p>
+                        We use your information to:
+                    </p>
+                    <ul class="list-decimal list-inside my-[15px] last:mb-0">
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Provide, maintain, and improve our services
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Communicate with you
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Personalize your experience
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Ensure platform safety and security
+                        </li>
+                    </ul>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Sharing Your Information
+                    </h3>
+                    <p>
+                        We do not sell or share your personal information except:
+                    </p>
+                    <ul class="list-disc list-inside my-[15px] last:mb-0">
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            With trusted service providers
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            To comply with legal requirements
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            To protect our rights and users’ safety
+                        </li>
+                    </ul>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Data Security
+                    </h3>
+                    <p>
+                        We use industry-standard security measures to safeguard your data. However, no system is 100% secure.
+                    </p>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Your Rights
+                    </h3>
+                    <p>
+                        You may:
+                    </p>
+                    <ul class="list-disc list-inside my-[15px] last:mb-0">
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Request access to your data
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Request corrections or deletion
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Withdraw consent
+                        </li>
+                        <li class="leading-[1.7] mb-[8px] last:mb-0">
+                            Opt out of marketing communications
+                        </li>
+                    </ul>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Cookies
+                    </h3>
+                    <p>
+                        We use cookies to improve your experience. You can manage cookie settings in your browser.
+                    </p>
+                    <h3 class="!font-semibold text-base md:text-md lg:text-lg xl:text-xl mb-[15px] [&:not(:first-child)]:mt-[30px] md:[&:not(:first-child)]:mt-[40px]">
+                        Updates to This Policy
+                    </h3>
+                    <p>
+                        This policy may be updated as needed. Continued use of our site means you accept the updated policy.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- End Privacy Policy -->
+        
+        <!-- Still Need Help -->
+        <div class="relative z-[1] text-center">
+            <div class="container">
+                <h2 class="mb-[15px] md:mb-[20px] lg:mb-[25px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text_animation">
+                    Still Need Help?
+                </h2>
+                <p class="md:text-base lg:text-lg lg:max-w-[880px] mx-auto">
+                    Our support team is here to assist you with any questions or issues you might have.
+                </p>
+                <a href="contact.html" class="primary-btn mt-[10px] md:mt-[15px] lg:mt-[20px]">
+                    Contact Support
+                </a>
+            </div>
+            <div class="absolute top-1/2 -translate-y-1/2 left-0 right-0 -z-[1] text-center mx-auto light:opacity-30 light:invert">
+                <img src="assets/images/shapes/shape3.png" class="w-full" alt="shape3">
+            </div>
+        </div>
+        <!-- End Still Need Help -->
+        
+        <!-- Footer -->
+        <footer class="pt-[60px] md:pt-[80px] lg:pt-[100px] xl:pt-[120px]">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[25px]">
+                    <div>
+                        <a href="index.html" class="inline-block mb-[25px] md:mb-[30px] lg:mb-[35px]">
+                            <img src="assets/images/logo.svg" class="light:!hidden" alt="logo">
+                            <img src="assets/images/black-logo.svg" class="!hidden light:!inline-block" alt="black-logo">
+                        </a>
+                        <ul class="mb-[20px] md:mb-[25px] lg:mb-[30px]">
+                            <li class="mb-[12px] last:mb-0">
+                                Call: <a href="tel:+1(525)4849484" class="text-primary transition-all duration-300 ease-in-out hover:underline">+1 (525) 484 9484</a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                Email: <a href="/cdn-cgi/l/email-protection#6c04090000032c01191f0a0514420f0301" class="text-[#a0a0a0] light:text-body underline transition-all duration-300 ease-in-out hover:text-primary"><span class="__cf_email__" data-cfemail="ef878a838380af829a9c898697c18c8082">[email&#160;protected]</span></a>
+                            </li>
+                        </ul>
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px]">
+                            Working hours
+                        </h3>
+                        <p class="text-[#a0a0a0] light:text-body">
+                            Monday to Friday: 8:00 AM - 5:00PM 
+                        </p>
+                    </div>
+                    <div class="ltr:xl:pl-[125px] rtl:xl:pr-[125px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Explore
+                        </h3>
+                        <ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="index.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Home
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="events.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Events
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="about.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    About
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Music
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="contact.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="ltr:xl:pl-[80px] rtl:xl:pr-[80px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Albums
+                        </h3>
+                        <ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Ethereal
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Horizon
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Resonance
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Celestial
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    First Light
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="ltr:xl:pl-[45px] rtl:xl:pr-[45px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Connect
+                        </h3>
+                        <ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-facebook-fill text-white light:text-black relative -top-px"></i>
+                                    Facebook
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-youtube-fill text-white light:text-black relative -top-px"></i>
+                                    YouTube
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-tiktok-fill text-white light:text-black relative -top-px"></i>
+                                    TikTok
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-instagram-fill text-white light:text-black relative -top-px"></i>
+                                    Instagram
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-spotify-fill text-white light:text-black relative -top-px"></i>
+                                    Spotify
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pt-[60px] md:pt-[80px] lg:pt-[100px] xl:pt-[120px]"></div>
+                <div class="text-center ltr:md:text-left rtl:md:text-right grid grid-cols-1 md:grid-cols-2 gap-[15px] md:gap-[25px] items-center border-t border-white/10 light:border-black/10 py-[20px] md:py-[30px] lg:py-[40px]">
+                    <p class="text-[#a0a0a0] light:text-body !mb-0">
+                        © <span class="text-white light:text-black">Musfix</span>. All Rights Reserved by <a href="#" class="transition-all duration-300 ease-in-out text-primary hover:underline" target="_blank">EnvyTheme</a>
+                    </p>
+                    <ul class="flex items-center justify-center md:justify-end flex-wrap gap-[10px] md:gap-[15px] lg:gap-[20px]">
+                        <li>
+                            <a href="privacy-policy.html" class="text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <div class="w-px h-[14px] bg-[#a0a0a0] opacity-60"></div>
+                        </li>
+                        <li>
+                            <a href="terms-of-service.html" class="text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                Terms of Service
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+        
+        <!-- Back To Top -->
+        <button
+            type="button"
+            id="backToTopBtn"
+        >
+            <i class="flaticon-up-arrow"></i>
+        </button>
+        <!-- End Back To Top -->
+
+        <!-- Light/Dark Mode -->
+        <button type="button" id="lightDarkToggle">
+            <i class="ri-moon-fill"></i>
+        </button>
+        <!-- End Light/Dark Mode -->
+
+        <!-- LTR/RTL Mode -->
+        <button type="button" id="ltrRtlToggle">
+            <i class="ri-translate"></i>
+        </button>
+        <!-- End LTR/RTL Mode -->
+
+        <!-- Links Of JS File -->
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/parallax.min.js"></script>
+        <script src="assets/js/gsap.min.js"></script>
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+        <script src="assets/js/SplitText.min.js"></script>
+        <script src="assets/js/scrollCue.min.js"></script>
+        <script src="assets/js/ukiyo.min.js"></script>
+        <script src="assets/js/lenis.js"></script>
+        <script src="assets/js/fslightbox.js"></script>
+        <script src="assets/js/gsap-custom.js"></script>
+        <script src="assets/js/custom.js"></script>
+    </body>
+</html>

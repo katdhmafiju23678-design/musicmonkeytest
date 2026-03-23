@@ -1,0 +1,780 @@
+
+<!DOCTYPE html>
+<html dir="ltr">
+   <head>
+        <!-- Required meta tags -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Links Of CSS File -->
+        <link rel="stylesheet" href="assets/css/remixicon.css">
+        <link rel="stylesheet" href="assets/css/flaticon_musfix.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/scrollCue.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+
+        <!-- Favicon -->
+		<link rel="icon" type="image/png" href="assets/images/favicon.ico">
+
+        <!-- Title -->
+        <title>playmusicmonkey &#8211; music the soul of life</title>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+        <!-- Font Family -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+	<style>
+		.logo-loader img{
+		width:120px;
+		animation: logoAnimation 2s infinite ease-in-out;
+		}
+
+		@keyframes logoAnimation{
+
+		0%{
+		transform: scale(1) rotate(0deg);
+		opacity:0.7;
+		}
+
+		50%{
+		transform: scale(1.1) rotate(10deg);
+		opacity:1;
+		}
+
+		100%{
+		transform: scale(1) rotate(0deg);
+		opacity:0.7;
+		}
+
+		}
+		</style> 
+	</head>
+    <body>
+
+       
+        <!-- Preloader -->
+        <div
+            id="preloader"
+            class="fixed top-0 left-0 right-0 bottom-0 z-[999] bg-black light:bg-white flex items-center justify-center"
+        >
+           <div class="logo-loader">
+        <img src="assets/images/logo.png" alt="logo">
+    </div>
+        </div>
+        <!-- End Preloader -->
+        
+       <!-- Navbar -->
+        <div
+            class="py-[15px] md:py-[25px] lg:py-[5px] xl:py-[30px] fixed top-0 left-0 right-0 z-[4] transition-all duration-300 ease-in-out"
+            id="navbar"
+        >
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="relative flex items-center flex-wrap lg:flex-nowrap justify-between lg:justify-start">
+                    <a href="index.html" class="flex-none inline-block">
+                        <img src="assets/images/logo.png" alt="logo">
+                    </a>
+                    <div class="flex-none lg:hidden">
+                        <button
+                            type="button"
+                            id="navbarBurgerToggle"
+                            class="navbar-burger-toggle inline-block leading-none"
+                        >
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                            <span class="h-[3px] w-[30px] my-[5px] block bg-white"></span>
+                        </button>
+                    </div>
+                    <div class="hidden lg:flex items-center grow basis-full basis-auto gap-[25px] xl:gap-[35px]">
+                        <ul class="navbar-nav flex items-center flex-row gap-[25px] xl:gap-[35px] ltr:ml-auto rtl:mr-auto">
+                            <li class="nav-item relative">
+                                <a href="index.html" class="nav-link  relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                    Home
+                                </a>
+                                
+                            </li>
+							
+                           <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    About Us
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="about.html" class="nav-link relative active text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           About Us & Team
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="ourmission.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Our Mission
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="vision.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           Vision
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+									<li class="nav-item relative ">
+                                        <a href="artists.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Artists
+                                        </a>
+                                    </li>
+									<li class="nav-item relative">
+                                        <a href="events.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Events
+                                        </a>
+                                    </li>
+                            <li class="nav-item relative">
+                                <a href="talent-form.php" class="nav-link relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                   Talent Form
+                                </a>
+                            </li>
+							  <li class="nav-item relative">
+                                <a href="contact.php" class="nav-link relative py-[20px] block text-white transition-all duration-300 ease-in-out hover:text-primary">
+                                    Contact Us
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-[20px] xl:gap-[25px]">
+                            <div class="flex items-center gap-[8px] xl:gap-[10px] text-lg leading-none">
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-youtube-line"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-facebook-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-tiktok-fill"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-spotify-line"></i>
+                                </a>
+                                <a href="#" class="block text-white hover:text-primary transition-all duration-300 ease-in-out" target="_blank">
+                                    <i class="ri-instagram-line"></i>
+                                </a>
+                            </div>
+                            <button
+                                type="button"
+                                id="navbarBurgerToggle"
+                                class="navbar-burger-toggle flex items-center justify-center rounded-full text-lg w-[50px] h-[50px] text-white border border-primary transition-all duration-300 ease-in-out hover:bg-primary"
+                            >
+                                <i class="ri-menu-3-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Navbar -->
+        
+        
+        <!-- Sidebar Modal -->
+        <div class="sidebar-modal">
+            <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10">
+                <button
+                    type="button"
+                    class="inline-block w-[40px] h-[40px] flex items-center justify-center rounded-full border border-white/15 light:border-black/15 text-md leading-none text-white light:text-black transition-all duration-300 ease-in-out hover:text-white hover:bg-primary hover:border-primary"
+                >
+                    <i class="flaticon-close"></i>
+                </button>
+            </div>
+            <div class="overflow-y-scroll h-screen scrollbar" data-lenis-prevent>
+                <div class="p-[20px] md:p-[30px] lg:px-[40px] py-[30px] border-b border-white/15 light:border-black/10 lg:hidden">
+                    <ul class="sidebar-navbar-nav">
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="javascript:void(0);" class="nav-link dropdown-toggle block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Home
+                            </a>
+                         
+                        </li>
+						
+								   <li class="nav-item relative">
+                                <a href="javascript:void(0);" class="nav-link dropdown-toggle relative py-[20px] block !text-white transition-all duration-300 ease-in-out hover:underline">
+                                    About Us
+                                </a>
+                                <ul class="dropdown-menu absolute min-w-[270px] xl:min-w-[300px] bg-navy-black py-[25px] transition-all duration-300 ease-in-out">
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="about.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           About Us & Team
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="ourmission.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                            Our Mission
+                                        </a>
+                                    </li>
+                                    <li class="nav-item relative mb-[17px] last:mb-0">
+                                        <a href="vision.html" class="nav-link relative text-white px-[25px] block transition-all duration-300 ease-in-out hover:text-primary">
+                                           Vision
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                                <li class="nav-item mb-[20px] last:mb-0">
+                                    <a href="artists.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Artists
+                                    </a>
+                                </li>
+								<li class="nav-item mb-[20px] last:mb-0">
+                                    <a href="events.html" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                        Events
+                                    </a>
+                                </li>
+                        <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="talent-form.php" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Talent Form
+                            </a>
+                        </li>
+						  <li class="nav-item mb-[20px] last:mb-0">
+                            <a href="contact.php" class="nav-link block relative text-white light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-[20px] md:p-[30px] lg:p-[40px]">
+                    
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px] lg:mb-[20px]">
+                        Get In Touch
+                    </h3>
+                    <ul>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Email Us
+                                </span>
+                                <a href="mailto:Musicmonkeydigital@gmail.com" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    <span class="__cf_email__" data-cfemail="d0b2bfbfbbb9beb790bda5a3b6b9a8feb3bfbd">Musicmonkeydigital@gmail.com</span>
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Call Us
+                                </span>
+                                <a href="tel:+919867256229" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                    +91 98672 56229(WhatsApp Only)
+                                </a>
+                            </div>
+                        </li>
+                        <li class="group flex items-center gap-[15px] mb-[15px] md:mb-[20px] last:mb-0">
+                            <div class="flex items-center justify-center flex-none bg-black light:bg-[#f9f9f9] border border-white/20 light:border-black/10 text-primary w-[51px] h-[51px] rounded-full text-2xl transition-all duration-300 ease-in-out group-hover:bg-primary group-hover:border-primary group-hover:text-white">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold mb-[3px] text-[#a0a0a0] light:text-body">
+                                    Visit Us
+                                </span>
+                                <a href="#" target="_blank" class="light:text-black transition-all duration-300 ease-in-out hover:text-primary">
+                                   Office No.702, Gazdar Enclave,Opp. Yashraj Studios,Veera Desai Rd,Andheri (W), Mumbai ,Maharashtra, 400102.
+                                </a>
+                            </div>
+                        </li>
+                        
+                    </ul>
+                    <div class="mt-[20px] md:mt-[30px] lg:mt-[40px]"></div>
+                    <h3 class="!font-semibold text-base md:text-lg lg:text-xl mb-[15px]">
+                        Follow Us
+                    </h3>
+                    <ul class="flex items-center flex-wrap gap-[20px] text-lg">
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-youtube-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-facebook-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-tiktok-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-spotify-line"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-soundcloud-fill"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center gap-[5px] leading-none transition-all duration-300 ease-in-out hover:text-primary">
+                                <i class="ri-vimeo-fill"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="backdrop"></div>
+        <!-- End Sidebar Modal -->
+        
+        <!-- Page Banner -->
+        <div class="bg-black text-white relative z-[1] pt-[110px] md:pt-[150px] lg:pt-[130px] xl:pt-[170px] light:overflow-hidden">
+            <div class="container lg:!max-w-full xl:!max-w-[1650px]">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center">
+                    <div>
+                        <div class="ltr:lg:ml-auto rtl:lg:mr-auto lg:max-w-[455px] xl:max-w-[630px]">
+                            <h1 class="mb-[10px] md:mb-[15px] lg:mb-[20px] !text-white text-3xl md:text-5xl lg:text-6xl xl:text-[64px] text_animation">
+                              ABOUT US
+                            </h1>
+                            <ul class="md:text-base lg:text-lg flex items-center flex-wrap gap-[15px]">
+                                <li>
+                                    <a href="index.html" class="transition-all duration-300 ease-in-out hover:text-primary">
+                                        Home
+                                    </a>
+                                </li>
+                                <li>
+                                    <div class="w-[2px] h-[15px] md:h-[20px] bg-white rotate-[15deg]"></div>
+                                </li>
+                                <li>
+                                    ABOUT US
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative ltr:xl:ml-auto rtl:xl:mr-auto xl:max-w-[575px]">
+                        <img src="assets/images/page-banner3.jpg" alt="page-banner-image">
+                        <ul class="flex flex-wrap gap-[15px] sm:gap-[20px] md:gap-[30px] xl:gap-[50px] absolute bottom-0 left-0 right-0 p-[15px] sm:p-[20px] md:p-[30px]">
+                            <li>
+                                <span class="block mb-[3px]">
+                                    Call Us
+                                </span>
+                                <a href="tel+919867256229" class="font-bold text-md md:text-lg lg:text-xl transition-all duration-300 ease-in-out hover:text-primary">
+                                    +91 98672 56229(WhatsApp Only)
+                                </a>
+                            </li>
+                            <li>
+                                <span class="block mb-[3px]">
+                                    Email Us
+                                </span>
+                                <a href="mailto:Musicmonkeydigital@gmail.com" class="font-bold text-md md:text-lg lg:text-xl transition-all duration-300 ease-in-out hover:text-primary">
+                                    <span class="__cf_email__" data-cfemail="88eae7e7e3e1e6efc8e5fdfbeee1f0a6ebe7e5">Musicmonkeydigital@gmail.com</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute top-0 left-0 right-0 -z-[2] text-center mx-auto">
+                <img src="assets/images/shapes/shape13.png" class="w-full" alt="shape13">
+            </div>
+        </div>
+        <!-- End Page Banner -->
+        
+        <!-- About -->
+        <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px] relative z-[1]">
+            <div class="container">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/about.jpg" class="ukiyo !object-contain" alt="about-image">
+                    </div>
+                    <div>
+                        <p class="text-base md:text-lg xl:text-xl font-semibold">
+                       Music Monkey Entertainment LLP creates original musical works through collaborations with composers and vocalists, delivering distinctive creative concepts that shape a unique brand identity.</p>
+                        <p class="text-base md:text-lg xl:text-xl font-semibold"> Welcome to MUSIC MONKEY—a YouTube channel and streaming platform offering a curated catalog of Bollywood, Hindi, Punjabi, and dance music. 
+						Discover new solos, dance videos, and genre-spanning releases crafted for every mood.</p>
+						
+						<!--<div class="grid grid-cols-1 md:grid-cols-2 items-center gap-[25px] my-[25px] md:my-[35px]">
+                            <div class="ltr:xl:mr-[35px] rtl:xl:ml-[35px] ltr:md:border-r rtl:md:border-l border-white/20 light:border-black/20">
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">
+                                            15
+                                        </span>
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Albums
+                                    </span>
+                                </div>
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">200</span>+
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Shows
+                                    </span>
+                                </div>
+                                <div class="leading-none mb-[15px] last:mb-0 flex items-end gap-[10px]">
+                                    <span class="text-primary font-semibold text-4xl md:text-5xl">
+                                        <span class="counter">4</span>M+
+                                    </span>
+                                    <span class="text-base md:text-lg xl:text-xl font-medium">
+                                        Streams
+                                    </span>
+                                </div>
+                            </div>
+                            <div>
+                                <p>
+                                    Through 15 studio albums and countless live performances across Europe and North America, we have built a dedicated following of music lovers who appreciate authentic storytelling through sound.
+                                </p>
+                            </div>
+                        </div>-->
+                        <p class="text-base md:text-lg xl:text-xl font-semibold">
+                         NAME & GSTIN : MUSICMONKEY ENTERTAINMENT LLP & 27ABTFM2902K1ZV</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End About -->
+        
+       
+        <!-- Team -->
+        <div class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[120px]">
+            <div class="container">
+                <h2 class="mb-[25px] md:mb-[35px] lg:mb-[45px] xl:mb-[55px] !font-semibold text-3xl md:text-5xl lg:text-6xl xl:text-[64px] leading-[1.1] text-center text_animation">
+                    Meet The Team
+                </h2>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/sachinsir.jpg" class="ukiyo !object-contain" alt="Mr. Sachin Chavan">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+                    Mr. Sachin Chavan
+					</h3>
+					<p>Founder</p>
+                        <p class="" style=" text-align: justify;">
+                        A Stellar Indian Entrepreneur with more than 20 years of experience in various industries such as Finance, FMCG/Franchising, Media & Films, and Aviation. An enterprising and successful young business person; he found his core passion in Finance where he had an opportunity to work along with renowned business houses from across the fields throughout his career such as HDFC Bank, ICICI Bank Ltd, Centurion Bank, and Forbes. From the word go he understood the dynamics of each industry and gained experience and insightfulness of the Industry. He had an overwhelming experience during his tenure with VFSL, (Visagar Financial Services Ltd), a non-banking financial company. His expertise is in financial consultancy across the spectrum. provide a wide range of monetary advice. 
+						He is also acknowledged for promoting the VFSL (Visagar Financial Services Ltd) brand and leading from the front for strategic marketing initiatives to comply with the Company’s growth.</p>
+                        <p style=" text-align: justify;"> Mr. Sachin also finds his name in the community which has dedicated resources for CSR. Social Responsibility is one superseding of all other needs and is carried out through R.K HIV & AIDS RESEARCH AND CARE CENTRE. Fruits of hard work are achieved when it is manifested and he was awarded The Guinness World Records and regional, The Asia Book of Records Certificate for the Largest Medical Camp. His other noble initiatives include “Hospital on wheels”; providing basic Sanitation to Women and building more shelter homes for children. He has humbly supported a small step toward a Disease-Free nation. As Global Movie Magazine, DIRECTOR; Mr. Chavan has found a means to express his creative side and enjoy the social scenes in India. Presently, he shall nurture all aviation projects and devote his time and to the best of his ability to promote the Aviation business in India.</p>
+						
+						
+                    </div>
+                </div>
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/remosir.jpg" class="ukiyo !object-contain" alt=" Remo Dsouza">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+                    Remo Dsouza
+					</h3>
+					<p>Brand Ambassador</p>
+                        <p class="" style=" text-align: justify;">
+                       Remo D’Souza hails from Olavakkode, Palakkad, Kerala, and was born on April 2, 1974, in Bangalore. 
+					   He studied in Jamnagar, Gujarat where he completed his 12th standard. During his HSC board exam, he realized that he didn’t have any interest in his studies. He landed up in the city of dreams, Mumbai to make his career in dancing. He is a renowned dance choreographer, director, and celebrity judge and has several feathers to add to his cap. D’Souza is a choreographer of Bollywood films and music videos. He has choreographed several films. He made his television debut with the dance reality show Dance India Dance (DID) along with choreographers Terence Lewis and Geeta Kapoor as judges and mentors. He made his 
+					   directorial debut with the comedy film F.A.L.T.U, which received a positive response from critics.</p>
+                        <p style=" text-align: justify;"> Remo’s next directorial venture was the coming-of-age 3D dance-based film ABCD: Any Body Can Dance.  In 2015, Remo directed the second instalment of the ABCD franchise, titled Disney’s ABCD 2. He has also appeared in (seasons 4–7) of Jhalak Dikhhla Jaa with the Indian actress, Madhuri Dixit, and director Karan Johar. He was also the “super judge” on the prime-time dance show Dance Plus on Star Plus. In 2016, Remo directed A Flying Jatt,
+						which was released on 24 August 2016, 2018 he directed Race 3, the film starring Salman Khan, Anil Kapoor, Bobby Deol, and Jacqueline Fernandez.</p>
+						
+						
+                    </div>
+                </div>
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/Lizellemam.png" class="ukiyo !object-contain" alt="Lizelle D’Souza">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+                    Lizelle D’Souza
+					</h3>
+					<p>Co-Founder</p>
+                        <p class="" style=" text-align: justify;">She is a prominent producer in the Indian film and television industry, known for her significant contributions to dance-oriented projects. She is the wife of Celebrity choreographer and director Remo D’Souza. Together, they have collaborated on notable films such as ABCD: Any Body Can Dance and its sequel, Disney’s ABCD 2.
+						
+						</p> 
+						<p class="" style=" text-align: justify;">In addition to her work in film, Lizelle has been involved in producing popular television shows, managing production activities, and ensuring creative visions come to life.
+						</p> 
+						<p class="" style=" text-align: justify;">Lizelle is also recognized for her inspiring personal journey in health and fitness, having undergone a transformative weight loss journey that motivates many. Her active presence on social media showcases her fitness regime and family life, reflecting her commitment to both her professional and personal endeavors. As a supportive partner to Remo and a skilled producer, Lizelle continues to make her mark in the entertainment industry.
+						</p> 
+						<p class="" style=" text-align: justify;">she is also recognized for her inspiring personal journey in health and fitness, having undergone a transformative weight loss journey that motivates many. Her active presence on social media showcases her fitness regime and family life, reflecting her commitment to both her professional and personal endeavors. As a supportive partner to Remo and a skilled producer, Lizelle continues to make her mark in the entertainment industry.
+
+
+						</p>
+						
+						
+                    </div>
+                </div>
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/mohitsir.png" class="ukiyo !object-contain" alt="Mohit Singh">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+						Mohit Singh
+					</h3>
+					<p>Co-Founder</p>
+						<h4>Visionary Leader & Entrepreneur </h4>
+                        <p class="" style=" text-align: justify;">He is a young, renowned entrepreneur, investor, and director with a proven track record of building and scaling successful businesses. His expertise also extends to the events and fashion industries, where he has played a pivotal role in driving innovation and growth. With a keen eye for innovation and a passion for excellence, he has established himself as a respected figure in the industry.
+						</p> 
+						<h4>About Mohit Singh</h4>
+						<p class="" style=" text-align: justify;">With over 10 years of experience in leadership roles, He has developed a unique blend of strategic vision, operational expertise, and entrepreneurial spirit. His expertise spans various sectors, including Digital Marketing, Affiliate marketing, Events, and Fashion. Under his guidance, companies have achieved remarkable growth, expanded their global footprint, and earned numerous accolades. </p> 
+						
+						
+                    </div>
+                </div>
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/RAJIVsir.png" class="ukiyo !object-contain" alt=" RAJIV CHIBBER">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+						RAJIV CHIBBER
+					</h3>
+					<p>Buisness Development</p>
+						
+                        <p class="" style=" text-align: justify;">A passionate and results-driven professional with over three decades of experience, since 1987, in business development, marketing, and strategic expansion across multiple industries. Known for a strong work ethic, exceptional leadership, and outstanding people skills, he has successfully led organizations in diverse sectors, including Capricorn World (events), KC & Sons (construction), ADA Concepts (bath fittings), ARC Entertainment, JMD HVAC, and Glacier Refrigeration. With expertise in business strategy, financial management, and market expansion, he has driven growth, enhanced operational efficiency, and built lasting client relationships. A global traveller with a love for music, cars, and exploring new countries, he brings a blend of professional experience and personal passion to everything he does.
+				Mr. K.S is a highly accomplished event and hospitality expert, bringing over 16 years of experience to the industry. His extensive career has been marked by a deep passion for delivering outstanding service and creating memorable experiences. Mr. K.S has played an instrumental role in orchestrating numerous high-profile events. His meticulous attention to detail and unwavering commitment to excellence have earned him a stellar reputation among clients and peers alike.</p> 
+						
+						
+                    </div>
+                </div>
+				
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/mjsir.png" class="ukiyo !object-contain" alt="M.J. SINGH">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+						M.J. SINGH
+					</h3>
+					<p>PRO</p>
+						
+                        <p class="" style=" text-align: justify;">MJ Janks Media HQ, founded by MJ Singh, is a leading Media and Events company with over 27 years of experience in the Bollywood and entertainment industry. MJ Singh’s remarkable career spans PR for over 500 film mahurats, 300 film releases, 150 events, and 30 serials. He has been associated with iconic films and legendary actors, from Dilip Kumar, Dharmendra, and Amitabh Bachchan to contemporary stars like Shahrukh Khan, Salman Khan, and Akshay Kumar. Known for his inventiveness, MJ has been at the forefront of conceptualizing corporate events, music albums, and fashion shows, while also managing PR for international studios like Fox and personal PR for global icons such as Michael Jackson.In addition to his work in film and events, MJ Janks Media HQ has ventured into the digital world, selling over 100 films and web series to OTT platforms like Amazon, Netflix, and Disney Hotstar. The company also offers tailored gift hampers, supplying premium products to clubs, restaurants, retail stores, and five-star hotels. Their range includes healthy snacks, perfumes, handmade chocolates, organic produce, and more, with a commitment to quality and style in everything they do.
+</p>
+						
+                    </div>
+                </div>
+				
+				
+				<br>
+				<hr>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-[25px] items-center mt-[30px]">
+                    <div class="ltr:xl:mr-[105px] rtl:xl:ml-[105px]">
+                        <img src="assets/images/team/mrks.jpeg" class="ukiyo !object-contain" alt="Mr. K.S">
+                    </div>
+                    <div>
+					<h3 class="mb-[5px] md:mb-[10px] lg:mb-[10px] xl:mb-[10px] !font-semibold text-2xl md:text-3xl lg:text-3xl xl:text-[25px] leading-[1.1] text-left text_animation">
+						Mr. K.S
+					</h3>
+					<p>Events Partner</p>
+						
+                        <p class="" style=" text-align: justify;">Mr. K.S is a seasoned event and hospitality expert with over 16 years of experience, renowned for delivering exceptional service and creating unforgettable experiences. His expertise spans from conceptualizing to flawlessly executing high-profile corporate events, exclusive gatherings, and luxury hospitality functions. Known for his meticulous attention to detail and ability to craft bespoke, immersive experiences, he has earned a stellar reputation among clients and industry peers.A natural leader, Mr. K.S excels at coordinating teams, fostering collaboration, and maintaining high standards across all aspects of event execution. His strong industry relationships and adaptability to evolving trends ensure his work remains innovative and impactful. 
+						Trusted by high-profile clients, his dedication to excellence has solidified his position as a leader in the event and hospitality industry.</p>
+						
+                    </div>
+                </div>
+				
+				
+			</div>
+        </div>
+        <!-- End Team -->
+        
+      
+         <!-- Footer -->
+        <footer class="pt-[60px] md:pt-[80px] lg:pt-[100px] xl:pt-[120px]">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[25px]">
+                    <div>
+                        <a href="index.html" class="inline-block mb-[25px] md:mb-[30px] lg:mb-[35px]">
+                            <img src="assets/images/logo.png" class="light:!hidden" alt="logo">
+                            <img src="assets/images/logo.png" class="!hidden light:!inline-block" alt="black-logo">
+                        </a>
+                        <ul class="mb-[20px] md:mb-[25px] lg:mb-[30px]">
+                            <li class="mb-[12px] last:mb-0">
+                                Call: <a href="tel:+919867256229" class="text-primary transition-all duration-300 ease-in-out hover:underline">+91 98672 56229(WhatsApp Only)</a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                Email: <a href="mailto:Musicmonkeydigital@gmail.com" class="text-[#a0a0a0] light:text-body underline transition-all duration-300 ease-in-out hover:text-primary"><span class="__cf_email__" data-cfemail="5f373a3333301f322a2c393627713c3032">Musicmonkeydigital@gmail.com</span></a>
+                            </li>
+                        </ul>
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px]">
+                           Address :
+                        </h3>
+                        <p class="text-[#a0a0a0] light:text-body">
+                            Office No.702, Gazdar Enclave,Opp. Yashraj Studios,Veera Desai Rd,Andheri (W), Mumbai ,Maharashtra, 400102.
+                        </p>
+                    </div>
+                    <div class="ltr:xl:pl-[125px] rtl:xl:pr-[125px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Explore
+                        </h3>
+                        <ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="index.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Home
+                                </a>
+                            </li>
+                            
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="about.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    About
+                                </a>
+                            </li>
+							 <li class="mb-[12px] last:mb-0">
+                                <a href="artists.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Artists
+                                </a>
+                            </li>
+							<li class="mb-[12px] last:mb-0">
+                                <a href="events.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Events
+                                </a>
+                            </li>
+                           
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="contact.php" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="ltr:xl:pl-[80px] rtl:xl:pr-[80px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Location
+                        </h3>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.3669210059647!2d72.83114457502903!3d19.135409532081393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b62388a96edb%3A0xb7681ffdba20b53e!2sYash%20Raj%20Films%20Private%20Limited!5e0!3m2!1sen!2sin!4v1773660275064!5m2!1sen!2sin" width="200" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        
+                        <!--<ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Ethereal
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Horizon
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Resonance
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    Celestial
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="music-details.html" class="inline-block text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    First Light
+                                </a>
+                            </li>
+                        </ul>-->
+                    </div>
+                    <div class="ltr:xl:pl-[45px] rtl:xl:pr-[45px]">
+                        <h3 class="!font-semibold text-lg md:text-xl mb-[15px] md:mb-[20px]">
+                            Connect
+                        </h3>
+                        <ul>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-facebook-fill text-white light:text-black relative -top-px"></i>
+                                    Facebook
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-youtube-fill text-white light:text-black relative -top-px"></i>
+                                    YouTube
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-tiktok-fill text-white light:text-black relative -top-px"></i>
+                                    TikTok
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-instagram-fill text-white light:text-black relative -top-px"></i>
+                                    Instagram
+                                </a>
+                            </li>
+                            <li class="mb-[12px] last:mb-0">
+                                <a href="#" class="flex items-center gap-[5px] text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                    <i class="ri-spotify-fill text-white light:text-black relative -top-px"></i>
+                                    Spotify
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pt-[60px] md:pt-[80px] lg:pt-[100px] xl:pt-[120px]"></div>
+                <div class="text-center ltr:md:text-left rtl:md:text-right grid grid-cols-1 md:grid-cols-2 gap-[15px] md:gap-[25px] items-center border-t border-white/10 light:border-black/10 py-[20px] md:py-[30px] lg:py-[40px]">
+                    <p class="text-[#a0a0a0] light:text-body !mb-0">
+                         © <span class="text-white">2023 – Music Monkey</span>. All Rights Reserved. 
+                    </p>
+                    <ul class="flex items-center justify-center md:justify-end flex-wrap gap-[10px] md:gap-[15px] lg:gap-[20px]">
+                        <li>
+                            <a href="privacy-policy.html" class="text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <div class="w-px h-[14px] bg-[#a0a0a0] opacity-60"></div>
+                        </li>
+                        <li>
+                            <a href="terms-of-service.html" class="text-[#a0a0a0] light:text-body transition-all duration-300 ease-in-out hover:text-primary">
+                                Terms of Service
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+        
+        <!-- Back To Top -->
+        <button
+            type="button"
+            id="backToTopBtn"
+        >
+            <i class="flaticon-up-arrow"></i>
+        </button>
+        <!-- End Back To Top -->
+
+        <!-- Light/Dark Mode -->
+        <button type="button" id="lightDarkToggle">
+            <i class="ri-moon-fill"></i>
+        </button>
+        <!-- End Light/Dark Mode -->
+
+    
+
+        <!-- Links Of JS File -->
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/parallax.min.js"></script>
+        <script src="assets/js/gsap.min.js"></script>
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+        <script src="assets/js/SplitText.min.js"></script>
+        <script src="assets/js/scrollCue.min.js"></script>
+        <script src="assets/js/ukiyo.min.js"></script>
+        <script src="assets/js/lenis.js"></script>
+        <script src="assets/js/fslightbox.js"></script>
+        <script src="assets/js/gsap-custom.js"></script>
+        <script src="assets/js/custom.js"></script>
+    </body>
+</html>
